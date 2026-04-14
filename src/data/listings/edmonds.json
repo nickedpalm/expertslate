@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "community-engineering-services-pllc-edmonds",
+    "name": "Community Engineering Services, PLLC",
+    "city": "edmonds",
+    "state": "WA",
+    "address": "",
+    "lat": 47.8105738,
+    "lng": -122.3774952,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Mechanical engineering expert witness services in plumbing, failure analysis, forensic engineering, accident reconstruction, and construction.",
+    "certifications": [],
+    "services": [
+      "commercial plumbing",
+      "water damage",
+      "forensic engineering"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:55",
+    "sentiment": null
+  }
+]

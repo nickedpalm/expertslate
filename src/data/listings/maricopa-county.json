@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "maricopa-county-expert-directory-maricopa-county",
+    "name": "Maricopa County Expert Directory",
+    "city": "maricopa-county",
+    "state": "AZ",
+    "address": "Not provided",
+    "lat": 33.34883,
+    "lng": -112.49123,
+    "phone": "Not provided",
+    "website": "https://www.maricopa.gov/639/Find-Experts",
+    "email": "adahelp@maricopa.gov",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "County-maintained list of experts who have been requested by attorneys as consultants or who have requested placement on the directory.",
+    "certifications": [],
+    "services": [
+      "Expert consulting",
+      "Litigation support"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:47",
+    "sentiment": null
+  }
+]

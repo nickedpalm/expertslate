@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "fc-expert-witness-jacksonville",
+    "name": "FC Expert Witness",
+    "city": "Jacksonville",
+    "state": "FL",
+    "address": "",
+    "lat": 30.3262247,
+    "lng": -81.6579179,
+    "phone": "1606934565",
+    "website": "https://fcexpertwitness.com",
+    "email": "info@fcexpertwitness.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides comprehensive expert witness testimony in various industries including business, hotel, and hospitality for cases throughout Florida.",
+    "certifications": [],
+    "services": [
+      "business expert testimony",
+      "hospitality industry experts",
+      "multi-industry case support"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:19",
+    "sentiment": null
+  },
+  {
+    "slug": "saponaro-inc-jacksonville",
+    "name": "Saponaro, Inc.",
+    "city": "Jacksonville",
+    "state": "FL",
+    "address": "",
+    "lat": 30.3262247,
+    "lng": -81.6579179,
+    "phone": "440-639-1413",
+    "website": "https://www.saponaroinc.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides Florida expert witness referral services with a flat fee, including highly qualified professionals, case evaluations, and medical peer review for attorneys and insurance professionals.",
+    "certifications": [],
+    "services": [
+      "expert witness referral",
+      "case evaluations",
+      "medical peer review"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:19",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "thorough",
+        "expedient",
+        "expert recommendations",
+        "professional",
+        "reliable",
+        "long-term partnership"
+      ],
+      "highlights": [
+        {
+          "text": "working with Saponaro, Inc. for over thirty years",
+          "sentiment": "positive"
+        },
+        {
+          "text": "always been thorough and expedient",
+          "sentiment": "positive"
+        },
+        {
+          "text": "great success with the experts they have recommended",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Saponaro, Inc. maintains an excellent reputation with clients, demonstrated by a 30+ year partnership and consistent praise for thorough, timely expert evaluations and recommendations in medical malpractice cases."
+    }
+  }
+]

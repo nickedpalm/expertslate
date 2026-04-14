@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "rodgers-law-firm-wilmington",
+    "name": "Rodgers Law Firm",
+    "city": "Wilmington",
+    "state": "NC",
+    "address": "",
+    "lat": 34.2352853,
+    "lng": -77.9487284,
+    "phone": "1773499767",
+    "website": "https://therodgerslawfirm.com",
+    "email": "support@name.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides credible expert witness testimony specializing in real estate, estate, and guardianship cases.",
+    "certifications": [],
+    "services": [
+      "real estate",
+      "estate",
+      "guardianship"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:04",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "responsive",
+        "excellent service",
+        "smooth process",
+        "helpful",
+        "quick to respond"
+      ],
+      "highlights": [
+        {
+          "text": "Couldn't recommend more. Richard was excellent.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Can't sing their praises enough.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "went above and beyond to ensure that everything was completed",
+          "sentiment": "positive"
+        },
+        {
+          "text": "clear and timely updates and responded to all queries promptly",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Rodgers Law Firm has an exceptionally strong reputation with universally positive reviews praising their responsiveness, expertise, and ability to simplify complex legal processes."
+    }
+  }
+]

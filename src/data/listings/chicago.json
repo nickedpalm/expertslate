@@ -1,0 +1,123 @@
+[
+  {
+    "slug": "robinson-stewart-montgomery-doppke-llc-chicago",
+    "name": "Robinson, Stewart, Montgomery & Doppke, LLC",
+    "city": "Chicago",
+    "state": "IL",
+    "address": "",
+    "lat": 41.8755616,
+    "lng": -87.6244212,
+    "phone": "",
+    "website": "https://rsmdlaw.com/what-we-do-illinois-legal-ethics/expert-witness/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Testifying and consulting experts in cases involving lawyer professional responsibility and legal ethics.",
+    "certifications": [],
+    "services": [
+      "Legal Ethics",
+      "Professional Responsibility"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:25",
+    "sentiment": null
+  },
+  {
+    "slug": "the-patterson-law-firm-llc-chicago",
+    "name": "The Patterson Law Firm, LLC",
+    "city": "Chicago",
+    "state": "IL",
+    "address": "",
+    "lat": 41.8755616,
+    "lng": -87.6244212,
+    "phone": "(312) 223-1699",
+    "website": "https://pattersonlawfirm.com/practice-areas/expert-witness-services/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Expert witness testimony in legal malpractice actions for plaintiffs, defendants, and insurance companies.",
+    "certifications": [],
+    "services": [
+      "Legal Malpractice",
+      "Litigation Support"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:25",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "knowledgeable",
+        "reliable communication",
+        "excellent outcomes",
+        "trustworthy",
+        "client-focused"
+      ],
+      "highlights": [
+        {
+          "text": "Nothing but good things to say about the firm and the lawyers, office staff, and paralegals",
+          "sentiment": "positive"
+        },
+        {
+          "text": "My experience with Patterson has been nothing but stellar",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Michael and his team knew what they were doing and got me a solid outcome",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I rarely give out 5 stars, but they truly deserve it",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "The Patterson Law Firm has an exceptionally strong reputation with uniformly positive reviews praising their professionalism, expertise, communication, and genuine dedication to client success across diverse legal matters."
+    }
+  },
+  {
+    "slug": "warady-davis-llp-chicago",
+    "name": "Warady & Davis LLP",
+    "city": "Chicago",
+    "state": "IL",
+    "address": "",
+    "lat": 41.8755616,
+    "lng": -87.6244212,
+    "phone": "",
+    "website": "https://waradydavis.com/service/litigation-support-services/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Litigation support services including expert witness testimony, damage determination, and business valuation.",
+    "certifications": [],
+    "services": [
+      "Expert Witness Testimony",
+      "Damage Determination",
+      "Business Valuation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:25",
+    "sentiment": null
+  }
+]

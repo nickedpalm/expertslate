@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "robert-stolzberg-brookline",
+    "name": "Robert Stolzberg",
+    "city": "brookline",
+    "state": "MA",
+    "address": "",
+    "lat": 42.332918,
+    "lng": -71.1187829,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Self-employed legal malpractice expert witness with national experience providing testimony and consultation on legal ethics, civil procedure, and dispute resolution.",
+    "certifications": [],
+    "services": [
+      "legal malpractice",
+      "attorney malpractice",
+      "legal ethics",
+      "breach of fiduciary duty",
+      "professional responsibility"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:56",
+    "sentiment": null
+  }
+]

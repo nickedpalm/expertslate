@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "collins-attorneys-rio-rancho",
+    "name": "Collins Attorneys",
+    "city": "rio-rancho",
+    "state": "NM",
+    "address": "",
+    "lat": 35.3108227,
+    "lng": -106.6847453,
+    "phone": "",
+    "website": "https://www.collinsattorneys.com/expert-witness-fees-and-costs/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Law firm discussing expert witness services for accident cases, including review of medical records, accident reconstructions, and testimony in depositions and trials.",
+    "certifications": [],
+    "services": [
+      "accident reconstruction",
+      "medical record review",
+      "expert testimony"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:47:10",
+    "sentiment": null
+  }
+]

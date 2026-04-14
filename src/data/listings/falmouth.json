@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "seak-inc-falmouth",
+    "name": "SEAK, Inc.",
+    "city": "falmouth",
+    "state": "DC",
+    "address": "",
+    "lat": 0,
+    "lng": 0,
+    "phone": "(508) 457-5150",
+    "website": "https://www.seakexperts.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Expert witness directory providing access to over 2000 experts by specialty, name, or location, including those in DC areas, for litigation support, reports, and testimony.",
+    "certifications": [],
+    "services": [
+      "expert witness directory",
+      "advertising experts",
+      "specialty matching"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:47:18",
+    "sentiment": null
+  }
+]

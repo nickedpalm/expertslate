@@ -1,0 +1,46 @@
+[
+  {
+    "slug": "sutton-pierce-san-francisco",
+    "name": "Sutton Pierce",
+    "city": "San Francisco",
+    "state": "CA",
+    "address": "660 4th St #716, San Francisco, CA",
+    "lat": 37.7879363,
+    "lng": -122.4075201,
+    "phone": "2545352419",
+    "website": "https://www.suttonpierce.com",
+    "email": "18d2f96d279149989b95faf0a4b41882@sentry-next.wixpress.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Connects legal teams with expert witnesses across various fields for litigation support nationwide.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:43:55",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "assistance",
+        "helpful",
+        "professional",
+        "reliable",
+        "collaborative"
+      ],
+      "highlights": [
+        {
+          "text": "We appreciate Sutton Pierce's assistance on this matter and look forward to the next, as always!",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Sutton Pierce receives strong positive sentiment with clients expressing appreciation for their assistance and demonstrating confidence in ongoing future collaboration."
+    }
+  }
+]

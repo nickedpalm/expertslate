@@ -1,0 +1,185 @@
+[
+  {
+    "slug": "consolidated-consultants-ccc-detroit",
+    "name": "Consolidated Consultants (CCc)",
+    "city": "Detroit",
+    "state": "MI",
+    "address": "Not provided",
+    "lat": 42.3315509,
+    "lng": -83.0466403,
+    "phone": "Not provided",
+    "website": "Not provided",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Nationwide expert witness and medical expert witness referral service operating since 1995, available for Oklahoma cases including professional engineering and mass torts.",
+    "certifications": [],
+    "services": [
+      "expert witness referrals",
+      "medical expert witnesses",
+      "professional engineering"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:59",
+    "sentiment": null
+  },
+  {
+    "slug": "grabel-associates-detroit",
+    "name": "Grabel & Associates",
+    "city": "Detroit",
+    "state": "MI",
+    "address": "Not provided",
+    "lat": 42.3315509,
+    "lng": -83.0466403,
+    "phone": "Not provided",
+    "website": "https://www.grabellaw.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Criminal defense law firm with access to expert witnesses for cases ranging from drunk driving to assault and battery to first-degree murder",
+    "certifications": [],
+    "services": [
+      "Criminal defense expert witnesses",
+      "Expert testimony"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:18",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professionalism",
+        "dedication",
+        "reliable",
+        "trustworthy",
+        "expert resources",
+        "communication"
+      ],
+      "highlights": [
+        {
+          "text": "Best attorney in state of Michigan. Caring and a true friend.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I could not have been more satisfied with the level of professionalism and dedication",
+          "sentiment": "positive"
+        },
+        {
+          "text": "He fought for a great injustice for our son and was able to provide an outcome that gave his life back",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I couldn't be happier with the results that we received",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Grabel & Associates receives overwhelmingly positive sentiment with perfect 5-star ratings, praised for exceptional professionalism, dedication, expert resources, trustworthiness, and life-changing legal outcomes that clients deeply appreciate."
+    }
+  },
+  {
+    "slug": "jurispro-detroit",
+    "name": "JurisPro",
+    "city": "Detroit",
+    "state": "MI",
+    "address": "Not provided",
+    "lat": 42.3315509,
+    "lng": -83.0466403,
+    "phone": "Not provided",
+    "website": "https://www.jurispro.com",
+    "email": "info@JurisPro.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Free online directory of expert witnesses searchable by name and area of expertise, covering Michigan and all U.S. states",
+    "certifications": [],
+    "services": [
+      "Expert witness directory",
+      "Employment experts",
+      "Specialized consultants"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:18",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "user-friendly",
+        "high-quality cases",
+        "effective marketing",
+        "professional network",
+        "case retention",
+        "qualified experts"
+      ],
+      "highlights": [
+        {
+          "text": "My recent case retention through JurisPro was so substantial it will pay for my listing for the rest of my career.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I have found JurisPro to be perhaps the best organized, most technically advanced and most user-friendly website.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "JurisPro has provided me three new high quality cases in the first five months of 2004.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "JurisPro should be the first choice of legal professionals who seek qualified experts.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "JurisPro receives overwhelmingly positive sentiment from legal professionals and expert witnesses, with reviewers consistently praising its effectiveness in generating high-quality cases, user-friendly design, and strong ROI."
+    }
+  },
+  {
+    "slug": "seak-inc-detroit",
+    "name": "SEAK, Inc.",
+    "city": "Detroit",
+    "state": "MI",
+    "address": "Not provided",
+    "lat": 42.3315509,
+    "lng": -83.0466403,
+    "phone": "Not provided",
+    "website": "https://www.seakexperts.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Expert witness directory and referral service covering legal, employment, and specialized expert witnesses across multiple states including Michigan",
+    "certifications": [],
+    "services": [
+      "Expert witness directory",
+      "Litigation support",
+      "Expert testimony referrals"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:18",
+    "sentiment": null
+  }
+]

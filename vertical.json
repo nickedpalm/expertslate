@@ -1,0 +1,195 @@
+{
+  "name": "Expert Witnesses",
+  "brandName": "ExpertSlate",
+  "slug": "expertslate",
+  "domain": "expertslate.com",
+  "siteUrl": "https://expertslate.com",
+  "tagline": "Find qualified expert witnesses for your case",
+  "description": "The most comprehensive directory of expert witnesses across medical, engineering, financial, and scientific disciplines in the United States",
+  "jobValue": "$2,500-25,000+ per case",
+  "industry": "legal",
+  "primaryKeyword": "expert witness",
+  "secondaryKeywords": [
+    "forensic expert",
+    "expert witness directory",
+    "litigation consultant",
+    "medical expert witness",
+    "accident reconstruction expert",
+    "engineering expert witness",
+    "financial expert witness"
+  ],
+  "certifications": [
+    "Board-certified (specialty-specific)",
+    "Professional licensure (state-specific)",
+    "Fellow / Diplomate of specialty board",
+    "Published / peer-reviewed in field",
+    "Court-qualified as expert (prior testimony)"
+  ],
+  "extraFields": [],
+  "cityPagePromptContext": "Expert witnesses are qualified professionals retained by attorneys to\nprovide expert opinion testimony in civil and criminal matters. They span\ndisciplines including medicine, engineering, accounting, accident\nreconstruction, forensic science, psychology, construction defects,\nproduct liability, and more. Attorneys hire them to explain technical\nor specialized knowledge to judges and juries, produce expert reports,\nprovide depositions, and testify at trial. Rates typically $350-$1,000/hr,\ntotal case engagement $2,500-$25,000+.\n",
+  "contactEmail": "contact@expertslate.com",
+  "buyerPersona": "attorneys",
+  "servicePhrase": "expert witness services",
+  "primaryCredential": "board certification",
+  "buyerSearchContext": "when retaining an expert for a case",
+  "editorialAuthor": {
+    "name": "Nick Palmer",
+    "title": "Founder & Lead Researcher",
+    "bio": "After years working alongside attorneys retaining expert witnesses across dozens of matters, Nick built this directory to help litigation teams find qualified, court-tested experts without the research slog.",
+    "linkedin": "https://linkedin.com/in/nickedpalmer"
+  },
+  "stripeSponsoredLink": "",
+  "stripeCityProLink": "",
+  "stripeFeaturedMonthlyLink": "",
+  "stripeFeaturedAnnualLink": "",
+  "stripeCityProMonthlyLink": "",
+  "stripeCityProAnnualLink": "",
+  "stripeFeaturedProductId": "",
+  "stripeCityProProductId": "",
+  "stripeFeaturedMonthlyPriceId": "",
+  "stripeFeaturedAnnualPriceId": "",
+  "stripeCityProMonthlyPriceId": "",
+  "stripeCityProAnnualPriceId": "",
+  "pricing": {
+    "featuredMonthlyUsd": 99,
+    "featuredAnnualUsd": 891,
+    "cityProMonthlyUsd": 299,
+    "cityProAnnualUsd": 2691
+  },
+  "turnstileSitekey": "",
+  "turnsiteSitekey": "",
+  "googleAnalyticsId": "",
+  "foundedYear": 2026,
+  "listings": {
+    "schema": [
+      {
+        "key": "specialty_area",
+        "type": "enum",
+        "label": "Area of Expertise",
+        "display": "badge",
+        "facet": true,
+        "enum": [
+          "Medical/Healthcare",
+          "Engineering",
+          "Accounting/Finance",
+          "Construction",
+          "Forensics",
+          "IT/Cybersecurity",
+          "Accident Reconstruction",
+          "Economics",
+          "Real Estate/Appraisal",
+          "Intellectual Property",
+          "Psychology/Psychiatry",
+          "Other"
+        ],
+        "scrape_hint": "Extract from page headings, 'Areas of Expertise' sections, or meta descriptions; map discipline keywords (e.g., 'CPA', 'MD', 'P.E.') to enumerated categories."
+      },
+      {
+        "key": "years_experience",
+        "type": "number",
+        "label": "Years of Industry Experience",
+        "display": "text",
+        "facet": false,
+        "unit": "years",
+        "scrape_hint": "Look for 'X years of experience' statements in bio or summary; calculate from career timeline if dates provided (e.g., 'practicing since 1995'); default to null if ambiguous."
+      },
+      {
+        "key": "advanced_degree",
+        "type": "boolean",
+        "label": "Holds Advanced Degree (PhD, MD, JD, etc.)",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Scan credentials section or post-nominals (e.g., 'PhD', 'MD', 'MBA') in bio; return true if master's or higher mentioned, false otherwise."
+      },
+      {
+        "key": "professional_certifications",
+        "type": "multi_enum",
+        "label": "Professional Licenses & Certifications",
+        "display": "pill_list",
+        "facet": true,
+        "enum": [
+          "Board Certified (Medical)",
+          "Licensed PE (Engineering)",
+          "CPA",
+          "CFE (Fraud Examiner)",
+          "Licensed Appraiser",
+          "Forensic Certification",
+          "Other License",
+          "None Listed"
+        ],
+        "scrape_hint": "Extract from 'Certifications', 'Licenses', or credentials list; match keywords (e.g., 'Board Certified', 'PE', 'CPA') to enum values; collect all that apply."
+      },
+      {
+        "key": "prior_testimony_count",
+        "type": "enum",
+        "label": "Courtroom Testimony Experience",
+        "display": "badge",
+        "facet": true,
+        "enum": [
+          "1-5 cases",
+          "6-20 cases",
+          "21-50 cases",
+          "50+ cases",
+          "Not disclosed"
+        ],
+        "scrape_hint": "Search for 'testified in X cases' or 'over Y depositions' in CV or experience section; bucket numeric mentions into enum ranges; default to 'Not disclosed' if absent."
+      },
+      {
+        "key": "publications_count",
+        "type": "enum",
+        "label": "Publications & Research",
+        "display": "badge",
+        "facet": true,
+        "enum": [
+          "1-5 publications",
+          "6-20 publications",
+          "20+ publications",
+          "None listed"
+        ],
+        "scrape_hint": "Count entries in 'Publications', 'Articles', or CV bibliography; include peer-reviewed papers and books; map totals to ranges or 'None listed'."
+      },
+      {
+        "key": "teaching_experience",
+        "type": "boolean",
+        "label": "Teaching or Training Experience",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Look for 'Professor', 'Adjunct', 'Lecturer', 'Instructor' titles or mentions of training seminars/courses taught; return true if any found."
+      },
+      {
+        "key": "professional_memberships",
+        "type": "multi_enum",
+        "label": "Professional Organization Memberships",
+        "display": "pill_list",
+        "facet": true,
+        "enum": [
+          "SEAK (Expert Witness Training)",
+          "AAFS (Forensic Sciences)",
+          "NAFE (Forensic Engineers)",
+          "Medical Society/Board",
+          "AICPA/State CPA Society",
+          "Trial Expert Association",
+          "Other Professional Body",
+          "None Listed"
+        ],
+        "scrape_hint": "Extract from 'Memberships', 'Affiliations', or 'Organizations' sections; map recognized acronyms and society names to enum values; collect all applicable."
+      },
+      {
+        "key": "cv_url",
+        "type": "url",
+        "label": "Curriculum Vitae (CV)",
+        "display": "link",
+        "facet": false,
+        "scrape_hint": "Find links labeled 'CV', 'Resume', 'Download CV', or PDFs in /cv/ paths; capture full URL to hosted document."
+      },
+      {
+        "key": "hourly_rate_disclosed",
+        "type": "boolean",
+        "label": "Hourly Rate Disclosed",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Check for fee schedule, 'Rates', or '$X/hour' mentions; return true if any pricing information visible, false if 'contact for rates' or absent."
+      }
+    ]
+  }
+}

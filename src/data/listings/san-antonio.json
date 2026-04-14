@@ -1,0 +1,36 @@
+[
+  {
+    "slug": "linus-investigations-and-consulting-san-antonio",
+    "name": "LINUS Investigations and Consulting",
+    "city": "San Antonio",
+    "state": "TX",
+    "address": "Not provided",
+    "lat": 29.4246002,
+    "lng": -98.4951405,
+    "phone": "Not provided",
+    "website": "Not provided",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Forensic investigation and medicolegal consulting services specializing in death investigations, sexual assault cases, and child abuse investigations.",
+    "certifications": [],
+    "services": [
+      "Medicolegal death investigations",
+      "Sexual assault investigation",
+      "Child abuse investigation",
+      "Crime scene analysis",
+      "Forensic interviewing",
+      "Evidence integrity review"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:13",
+    "sentiment": null
+  }
+]

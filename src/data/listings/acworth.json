@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "triad-psych-acworth",
+    "name": "Triad Psych",
+    "city": "acworth",
+    "state": "GA",
+    "address": "",
+    "lat": 34.0659329,
+    "lng": -84.6768796,
+    "phone": "1304835378",
+    "website": "https://triadpsych.org",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Mental health practice providing expert witness and forensic services in social work, mental health assessments, evaluations, and testimony.",
+    "certifications": [],
+    "services": [
+      "mental health expert witness",
+      "forensic evaluations",
+      "social work testimony"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:45",
+    "sentiment": null
+  }
+]

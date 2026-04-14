@@ -1,0 +1,36 @@
+[
+  {
+    "slug": "new-auburn-energy-management-llc-edmond",
+    "name": "New Auburn Energy Management, LLC",
+    "city": "edmond",
+    "state": "OK",
+    "address": "",
+    "lat": 35.6571367,
+    "lng": -97.4649038,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Oil and gas consulting firm providing expert witness services by Mark R. Malone in engineering-related matters.",
+    "certifications": [],
+    "services": [
+      "oil and gas engineering",
+      "completions",
+      "hydraulic fracturing",
+      "drill outs",
+      "environmental",
+      "safety"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:59",
+    "sentiment": null
+  }
+]

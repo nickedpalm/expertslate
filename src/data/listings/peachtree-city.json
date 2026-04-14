@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "kitdarbycom-aviation-consulting-llc-peachtree-city",
+    "name": "KitDarby.com Aviation Consulting, LLC",
+    "city": "peachtree-city",
+    "state": "GA",
+    "address": "",
+    "lat": 33.3975472,
+    "lng": -84.5898256,
+    "phone": "(877) 334-2939",
+    "website": "https://kitdarby.com",
+    "email": "KitDarby@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Aviation consulting firm offering expert witness services in pilot career value, employment, airline pilots, and aviation-related litigation.",
+    "certifications": [],
+    "services": [
+      "aviation expert witness",
+      "pilot career value",
+      "employment disputes"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:45",
+    "sentiment": null
+  }
+]

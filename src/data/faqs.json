@@ -1,0 +1,50 @@
+[
+  {
+    "question": "How much does an expert witness cost per hour?",
+    "answer": "Expert witness hourly rates typically range from $300 to over $1,000 depending on specialty, credentials, and geographic location. These fees generally cover case review time, report preparation, depositions, and trial testimony. Total costs vary significantly based on case complexity and duration, so requesting a detailed fee structure upfront\u2014including expenses like travel and materials\u2014helps prevent budget overruns during litigation."
+  },
+  {
+    "question": "What does an expert witness fee include?",
+    "answer": "Expert fees usually cover initial case review, document analysis, opinion formation, written reports, deposition preparation and attendance, trial testimony, and consulting with legal teams. Some experts charge separately for travel time, research materials, or administrative tasks. Clarify what's included in the hourly or flat rate during initial discussions to avoid unexpected charges as the case progresses through discovery and trial."
+  },
+  {
+    "question": "How do I know if an expert witness is qualified for my case?",
+    "answer": "Qualified experts demonstrate specific education, training, experience, or specialized knowledge directly relevant to your case issues. Review their CV for credentials in the precise subject matter, prior testimony in similar cases, and peer-recognized achievements like publications or certifications. Courts apply Daubert or Frye standards to assess reliability, so expertise must align tightly with the technical or scientific questions at issue."
+  },
+  {
+    "question": "Has the expert witness ever been disqualified from testifying?",
+    "answer": "Ask candidates to disclose any prior court exclusions, Daubert challenges, or instances where their testimony was limited or struck. Previous disqualifications may indicate methodological weaknesses, credibility issues, or failure to meet evidentiary standards. While one exclusion doesn't disqualify someone entirely, patterns of judicial rejection signal potential risks that opposing counsel will exploit during cross-examination."
+  },
+  {
+    "question": "How much courtroom testimony experience should an expert have?",
+    "answer": "Experienced expert witnesses have testified in deposition and trial settings multiple times, ideally in cases similar to yours. While newer experts can be credible, those with proven courtroom performance handle cross-examination pressure better and understand judicial expectations. Request specifics about the number of depositions given, trials testified at, and outcomes to gauge their readiness for high-stakes testimony."
+  },
+  {
+    "question": "What is the expert's ratio of plaintiff versus defense work?",
+    "answer": "Experts should disclose the percentage of cases they've worked for plaintiffs versus defendants, as extreme imbalances may suggest bias. A heavily one-sided history creates \"hired gun\" perceptions that juries and judges discount. While some specialization is normal, roughly balanced experience or clear explanations for skewed ratios demonstrate objectivity and reduce impeachment risks during cross-examination."
+  },
+  {
+    "question": "How do expert witnesses avoid conflicts of interest?",
+    "answer": "Reputable experts conduct conflicts checks to identify prior engagements with opposing parties, related entities, or overlapping subject matter. Full disclosure of past testimony for or against your opponent is essential, as hidden relationships invite disqualification motions and undermine case strategy. Confirm the expert has no financial, professional, or personal ties that compromise perceived neutrality before engagement."
+  },
+  {
+    "question": "What methodology will the expert use to form opinions?",
+    "answer": "Experts must outline their analytical process\u2014data sources reviewed, testing protocols, industry standards applied, and reasoning chains leading to conclusions. Courts require methodologies to be reliable, peer-accepted, and scientifically sound under Daubert or Frye standards. Vague or untested approaches risk exclusion, leaving your case without critical evidence, so demand detailed explanations during vetting."
+  },
+  {
+    "question": "Can the expert meet court-imposed deadlines for reports and testimony?",
+    "answer": "Confirm the expert's availability to meet specific disclosure deadlines, deposition dates, and trial schedules despite their workload. Scheduling conflicts or overcommitment can force costly continuances, sanctions, or rushed opinions that lack thoroughness. Discuss timeline expectations upfront and build in buffer time for unforeseen delays or additional analysis requests as the case develops."
+  },
+  {
+    "question": "How does an expert explain technical concepts to juries?",
+    "answer": "Effective experts translate complex subject matter into clear, accessible language without oversimplifying or losing accuracy. Ask for examples of past testimony or demonstrations they've used to educate lay audiences. Poor communicators confuse jurors, weakening persuasive impact regardless of credentials. Look for teaching experience, visual aid proficiency, or analogies that make specialized knowledge understandable to non-experts."
+  },
+  {
+    "question": "What documents does an expert need to form a reliable opinion?",
+    "answer": "Experts require comprehensive case materials\u2014medical records, technical specifications, incident reports, or financial data\u2014relevant to their analysis. Incomplete information forces costly opinion revisions or creates vulnerabilities opposing counsel will exploit. Request a detailed list of needed documents early, including site access or testing requirements, to ensure thorough preparation and avoid gaps that undermine credibility."
+  },
+  {
+    "question": "How do experts stay current in their field?",
+    "answer": "Look for ongoing professional development through certifications, academic appointments, peer-reviewed publications, conference participation, or industry association memberships. Experts relying on outdated knowledge face damaging cross-examination on evolving standards, technologies, or research. Current expertise demonstrates commitment to accuracy and insulates opinions from challenges based on superseded methodologies or emerging scientific consensus."
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "centennial-advisory-group-tarrytown",
+    "name": "Centennial Advisory Group",
+    "city": "tarrytown",
+    "state": "NY",
+    "address": "",
+    "lat": 41.0762077,
+    "lng": -73.8587461,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Expert witness services in employment, vocational rehabilitation, executive compensation, financial services, hedge funds, private equity, and wrongful termination.",
+    "certifications": [],
+    "services": [
+      "employment litigation",
+      "wrongful termination",
+      "financial compensation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:03",
+    "sentiment": null
+  }
+]

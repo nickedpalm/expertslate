@@ -1,0 +1,94 @@
+[
+  {
+    "slug": "litili-group-inc-philadelphia",
+    "name": "LITILI Group, Inc.",
+    "city": "Philadelphia",
+    "state": "PA",
+    "address": "unknown",
+    "lat": 39.7424537,
+    "lng": -75.8645144,
+    "phone": "unknown",
+    "website": "https://litiligroup.com",
+    "email": "info@litiligroup.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "National network providing vetted expert witnesses in medicine, business, real estate, engineering for Pennsylvania litigation.",
+    "certifications": [],
+    "services": [
+      "medical expert witnesses",
+      "business experts",
+      "engineering and real estate experts"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:32",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "reliable",
+        "experienced",
+        "trustworthy",
+        "efficient",
+        "defensible",
+        "on-time"
+      ],
+      "highlights": [
+        {
+          "text": "LITILI has consistently provided highly defensible expert witnesses",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Expert witnesses that are good are hard to find but LITILI has more experienced ones",
+          "sentiment": "positive"
+        },
+        {
+          "text": "LITILI pulls through and provides us exactly who we need",
+          "sentiment": "positive"
+        },
+        {
+          "text": "LITILI's experts always deliver on time and on schedule",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "LITILI Group, Inc. receives overwhelmingly positive sentiment from legal professionals who consistently praise their reliable, experienced expert witnesses and efficient service delivery."
+    }
+  },
+  {
+    "slug": "litigation-economic-forensic-consulting-group-llc-philadelphia",
+    "name": "Litigation Economic & Forensic Consulting Group LLC",
+    "city": "Philadelphia",
+    "state": "PA",
+    "address": "unknown",
+    "lat": 39.7424537,
+    "lng": -75.8645144,
+    "phone": "unknown",
+    "website": "https://seakexperts.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers economic damages expert witness services in insurance, business disputes, accounting, lost profits, and reinsurance.",
+    "certifications": [],
+    "services": [
+      "economic damages calculations",
+      "business damages expert",
+      "insurance damages and underwriting"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:32",
+    "sentiment": null
+  }
+]

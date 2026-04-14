@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "rpc-consulting-mandeville",
+    "name": "RPC Consulting",
+    "city": "mandeville",
+    "state": "LA",
+    "address": "1125 North Causeway Boulevard, Suite 2, Mandeville, Louisiana 70471",
+    "lat": 30.3582305,
+    "lng": -90.0657477,
+    "phone": "(985) 674-7585",
+    "website": "https://www.rpcconsulting.com",
+    "email": "info@rpcconsulting.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Expert witness and litigation consulting services providing economists, life care planners, vocational experts, and medical review services for plaintiff and defense cases across Louisiana",
+    "certifications": [],
+    "services": [
+      "Life Care Planning",
+      "Vocational Expert Testimony",
+      "Economic Analysis",
+      "Medical Review",
+      "Litigation Consulting"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:38",
+    "sentiment": null
+  }
+]

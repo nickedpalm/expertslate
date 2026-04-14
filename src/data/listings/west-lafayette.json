@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "med-institute-inc-west-lafayette",
+    "name": "MED Institute Inc.",
+    "city": "west-lafayette",
+    "state": "IN",
+    "address": "",
+    "lat": 40.4258686,
+    "lng": -86.9080655,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides expert witness services in biomedical engineering, medical devices, failure analysis, products liability, mechanical engineering, biomechanics, laboratories & testing, MRI safety, FDA regulatory, finite element analysis, electromagnetic compatibility, and patent analysis.",
+    "certifications": [],
+    "services": [
+      "medical device failure analysis",
+      "biomedical engineering",
+      "FDA regulatory compliance"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:08",
+    "sentiment": null
+  }
+]

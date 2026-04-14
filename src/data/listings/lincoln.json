@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "physician-legal-consultants-of-nebraska-lincoln",
+    "name": "Physician Legal Consultants of Nebraska",
+    "city": "lincoln",
+    "state": "NE",
+    "address": "",
+    "lat": 40.8088861,
+    "lng": -96.7077751,
+    "phone": "(402) 617-6103",
+    "website": "https://plcne.com",
+    "email": "info@ndiscovered.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Physician consultants assisting attorneys with medical aspects of cases including finding expert witnesses, medical research, and deposition preparation. Does not provide expert testimony.",
+    "certifications": [],
+    "services": [
+      "medical research",
+      "finding expert witnesses",
+      "deposition questions",
+      "attorney liaison"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:47:03",
+    "sentiment": null
+  }
+]

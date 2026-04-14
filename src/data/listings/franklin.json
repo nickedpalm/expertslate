@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "green-season-consulting-franklin",
+    "name": "Green Season Consulting",
+    "city": "franklin",
+    "state": "TN",
+    "address": "",
+    "lat": 35.925206,
+    "lng": -86.8689419,
+    "phone": "(615) 794-4377",
+    "website": "https://www.greenseasonconsulting.com",
+    "email": "18d2f96d279149989b95faf0a4b41882@sentry-next.wixpress.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Expert witness services analyzing, interpreting, and communicating scientific truth for legal cases.",
+    "certifications": [],
+    "services": [
+      "expert witness testimony",
+      "scientific analysis",
+      "forensic consulting"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:17",
+    "sentiment": null
+  }
+]

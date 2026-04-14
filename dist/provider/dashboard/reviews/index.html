@@ -1,0 +1,142 @@
+<!DOCTYPE html><html lang="en" dir="ltr"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="sitemap" href="/sitemap-index.xml"><link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex, nofollow"><title>Reviews — ExpertSlate</title><link rel="preload" href="/_astro/inter-latin-wght-normal.BgVq2Tq4.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/_astro/billing.CalRQ4yJ.css">
+<link rel="stylesheet" href="/_astro/billing.CXLClESL.css"></head> <body> <!-- Loading overlay --> <div id="dash-loading" class="dash-loading"> <div style="text-align:center"> <div class="dash-spinner" style="margin:0 auto 12px"></div> <p style="font-size:14px;color:#6b7280">Loading dashboard...</p> </div> </div> <!-- Dashboard layout (hidden until auth verified) --> <div id="dash-app" class="dash-layout" style="display:none"> <!-- Mobile top bar --> <div class="dash-mobile-bar"> <a href="/" class="dash-logo"><img src="/logo-dark.png" alt="Dashboard" style="height:28px;width:auto;"></a> <button class="dash-hamburger" id="dash-menu-toggle" aria-label="Open menu"> <span></span><span></span><span></span> </button> </div> <!-- Mobile overlay --> <div class="dash-overlay" id="dash-overlay"></div> <aside class="dash-sidebar" id="dash-sidebar"> <button class="dash-sidebar-close" id="dash-sidebar-close" aria-label="Close menu">&times;</button> <a href="/" class="dash-logo"><img src="/logo-dark.png" alt="Dashboard" style="height:28px;width:auto;"></a> <div class="dash-section">Dashboard</div> <a class="dash-nav-item " href="/provider/dashboard/"> <span class="icon">&#x1f4ca;</span> Overview
+</a> <a class="dash-nav-item " href="/provider/dashboard/quotes/"> <span class="icon">&#x1f4e9;</span> Quote Requests
+<span id="nav-quotes-badge" class="badge" style="display:none"></span> </a> <a class="dash-nav-item active" href="/provider/dashboard/reviews/"> <span class="icon">&#x2b50;</span> Reviews
+</a> <div class="dash-section">Your Listing</div> <a class="dash-nav-item " href="/provider/dashboard/profile/"> <span class="icon">&#x1f3e2;</span> Edit Profile
+</a> <a class="dash-nav-item " href="/provider/dashboard/photos/"> <span class="icon">&#x1f4f7;</span> Photos
+</a> <a class="dash-nav-item " href="/provider/dashboard/service-area/"> <span class="icon">&#x1f5fa;&#xfe0f;</span> Service Area
+</a> <a id="nav-view-listing" class="dash-nav-item" href="#" target="_blank"> <span class="icon">&#x1f441;&#xfe0f;</span> View Live Listing
+</a> <div class="dash-section">Account</div> <a class="dash-nav-item " href="/provider/dashboard/billing/"> <span class="icon">&#x1f4b3;</span> Billing
+</a> <a class="dash-nav-item " href="/provider/dashboard/settings/"> <span class="icon">&#x2699;&#xfe0f;</span> Settings
+</a> <div class="dash-sidebar-bottom"> <div class="dash-user"> <div class="dash-avatar" id="nav-avatar">?</div> <div> <div class="dash-user-name" id="nav-user-name">Loading...</div> <div class="dash-user-plan" id="nav-user-plan">Free Plan</div> </div> </div> </div> </aside> <main class="dash-main">  <div class="dash-topbar"> <div> <h1>Reviews</h1> <div class="dash-topbar-sub">Manage your reviews and respond to client feedback.</div> </div> </div>  <div class="dash-card" style="margin-bottom:28px"> <div class="dash-card-body" style="text-align:center;padding:32px"> <div style="font-size:48px;font-weight:800;color:#1a1a2e" id="review-rating">—</div> <div id="review-stars" style="color:#f59e0b;font-size:20px;margin:8px 0"></div> <div style="font-size:14px;color:#6b7280" id="review-count">Loading reviews...</div> </div> </div>  <div class="dash-card"> <div class="dash-card-header"> <h2>All Reviews</h2> </div> <div id="reviews-list"> <div style="padding:60px;text-align:center;color:#9ca3af"> <p style="font-size:14px">Loading...</p> </div> </div> </div>  <div class="dash-card" style="margin-top:20px"> <div class="dash-card-body" style="text-align:center;padding:32px"> <div style="font-size:36px;margin-bottom:8px">&#x2b50;</div> <h3 style="font-size:16px;font-weight:700;margin-bottom:4px">Want more reviews?</h3> <p style="font-size:13px;color:#6b7280;margin-bottom:16px">Share your listing link with past clients and ask them to leave a review.</p> <div style="display:flex;align-items:center;gap:8px;max-width:400px;margin:0 auto"> <input type="text" id="listing-url" class="dash-input" readonly style="font-size:12px;background:#f9fafb"> <button id="copy-url" class="dash-btn dash-btn-primary" style="white-space:nowrap">Copy Link</button> </div> </div> </div> <script>(function(){const siteUrl = "https://expertslate.com";
+
+    window.addEventListener('dash-ready', async function() {
+      var slug = window.dashState.currentSlug;
+      var listingUrl = siteUrl + '/listing/' + slug + '/';
+      document.getElementById('listing-url').value = listingUrl;
+
+      document.getElementById('copy-url').addEventListener('click', function() {
+        navigator.clipboard.writeText(listingUrl);
+        this.textContent = 'Copied!';
+        var btn = this;
+        setTimeout(function() { btn.textContent = 'Copy Link'; }, 2000);
+      });
+
+      // Load review data from API instead of scraping HTML
+      try {
+        var resp = await fetch('/api/listing/' + slug);
+        if (resp.ok) {
+          var result = await resp.json();
+          var d = result.data || {};
+          var rating = parseFloat(d.rating) || 0;
+          var reviewCount = parseInt(d.review_count) || 0;
+
+          if (rating > 0) {
+            document.getElementById('review-rating').textContent = rating.toFixed(1);
+            var fullStars = Math.floor(rating);
+            var halfStar = rating - fullStars >= 0.5;
+            var starsHtml = '';
+            for (var i = 0; i < 5; i++) {
+              if (i < fullStars) starsHtml += '&#x2605;';
+              else if (i === fullStars && halfStar) starsHtml += '&#x2605;';
+              else starsHtml += '<span style="color:#d1d5db">&#x2606;</span>';
+            }
+            document.getElementById('review-stars').innerHTML = starsHtml;
+            document.getElementById('review-count').textContent = reviewCount + ' review' + (reviewCount !== 1 ? 's' : '') + ' (from Google/Yelp)';
+
+            document.getElementById('reviews-list').innerHTML =
+              '<div style="padding:40px;text-align:center;color:#6b7280">' +
+                '<p style="font-size:14px;font-weight:600;margin-bottom:8px">Your listing shows ' + rating.toFixed(1) + ' stars from ' + reviewCount + ' review' + (reviewCount !== 1 ? 's' : '') + '</p>' +
+                '<p style="font-size:13px;color:#9ca3af">These are aggregated from Google and Yelp. Individual review management and client review collection are coming soon.</p>' +
+              '</div>';
+          } else {
+            showEmptyState();
+          }
+        } else {
+          showEmptyState();
+        }
+      } catch(e) {
+        showEmptyState();
+      }
+
+      function showEmptyState() {
+        document.getElementById('review-rating').textContent = '\u2014';
+        document.getElementById('review-stars').innerHTML = '<span style="color:#d1d5db">&#x2606;&#x2606;&#x2606;&#x2606;&#x2606;</span>';
+        document.getElementById('review-count').textContent = 'No reviews collected yet';
+        document.getElementById('reviews-list').innerHTML =
+          '<div style="padding:60px;text-align:center;color:#9ca3af">' +
+            '<p style="font-size:36px;margin-bottom:12px">&#x2b50;</p>' +
+            '<p style="font-size:16px;font-weight:600">No reviews yet</p>' +
+            '<p style="font-size:13px;margin-top:8px">Share your listing link below and ask past clients to leave a review. Review management tools are coming soon.</p>' +
+          '</div>';
+      }
+    });
+  })();</script>  </main> </div> <script>
+      // Global dashboard auth + state
+      window.dashState = {
+        provider: null,
+        listings: [],
+        currentSlug: null,
+        listingData: {},
+      };
+
+      (async function initDashAuth() {
+        try {
+          var resp = await fetch('/api/auth/session', { credentials: 'include' });
+          var data = await resp.json();
+          if (!data.authenticated) {
+            var params = new URLSearchParams(window.location.search);
+            var listing = params.get('listing');
+            window.location.href = listing
+              ? '/provider/login?listing=' + encodeURIComponent(listing)
+              : '/provider/login';
+            return;
+          }
+          window.dashState.provider = data.provider;
+          window.dashState.listings = data.listings || [];
+
+          var params = new URLSearchParams(window.location.search);
+          window.dashState.currentSlug = params.get('listing') || window.dashState.listings[0] || null;
+
+          // Update sidebar
+          var p = data.provider;
+          var initials = (p.name || p.email || '??').substring(0, 2).toUpperCase();
+          document.getElementById('nav-avatar').textContent = initials;
+          document.getElementById('nav-user-name').textContent = p.name || p.email.split('@')[0];
+
+          if (window.dashState.currentSlug) {
+            document.getElementById('nav-view-listing').href = '/listing/' + window.dashState.currentSlug + '/';
+          }
+
+          // Show app
+          document.getElementById('dash-loading').style.display = 'none';
+          document.getElementById('dash-app').style.display = 'flex';
+
+          // Fire ready event for page-specific scripts
+          window.dispatchEvent(new CustomEvent('dash-ready'));
+        } catch (err) {
+          window.location.href = '/provider/login';
+        }
+      })();
+    </script> <script>
+      // Mobile sidebar toggle
+      (function() {
+        var toggle = document.getElementById('dash-menu-toggle');
+        var sidebar = document.getElementById('dash-sidebar');
+        var overlay = document.getElementById('dash-overlay');
+        var close = document.getElementById('dash-sidebar-close');
+
+        function openMenu() {
+          sidebar.classList.add('open');
+          overlay.classList.add('open');
+        }
+        function closeMenu() {
+          sidebar.classList.remove('open');
+          overlay.classList.remove('open');
+        }
+
+        toggle.addEventListener('click', openMenu);
+        close.addEventListener('click', closeMenu);
+        overlay.addEventListener('click', closeMenu);
+      })();
+    </script> </body> </html>

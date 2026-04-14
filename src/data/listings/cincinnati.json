@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "singla-consulting-cincinnati",
+    "name": "Singla Consulting",
+    "city": "cincinnati",
+    "state": "OH",
+    "address": "",
+    "lat": 39.1014537,
+    "lng": -84.5124602,
+    "phone": "(513) 512-0515",
+    "website": "https://www.singlaconsulting.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Medico-legal consultant and expert witness services for cases involving pain and injury, serving plaintiff and defense in Ohio, Kentucky, and Pennsylvania.",
+    "certifications": [],
+    "services": [
+      "expert witness testimony",
+      "deposition",
+      "trial testimony"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:38",
+    "sentiment": null
+  }
+]

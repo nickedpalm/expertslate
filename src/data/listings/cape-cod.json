@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "seak-inc-cape-cod",
+    "name": "SEAK, Inc.",
+    "city": "cape-cod",
+    "state": "MA",
+    "address": "",
+    "lat": 41.7987588,
+    "lng": -69.9960655,
+    "phone": "4142135623",
+    "website": "https://seak.com",
+    "email": "mail@seak.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "World's leading provider of expert witness training, directory services, and resources for expert witnesses, physicians, and professionals.",
+    "certifications": [],
+    "services": [
+      "expert witness training",
+      "expert witness directory",
+      "workers comp and occupational medicine seminars"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:56",
+    "sentiment": null
+  }
+]

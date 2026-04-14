@@ -1,0 +1,59 @@
+[
+  {
+    "slug": "saponaro-inc-independence",
+    "name": "Saponaro, Inc.",
+    "city": "independence",
+    "state": "OH",
+    "address": "",
+    "lat": 41.3816571,
+    "lng": -81.6406872,
+    "phone": "440-639-1413",
+    "website": "https://www.saponaroinc.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides expert witness services in all areas of litigation, including medical experts, peer review, and professional opinions for attorneys and insurance professionals.",
+    "certifications": [],
+    "services": [
+      "medical expert witness",
+      "peer review",
+      "litigation support"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:38",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "thorough",
+        "expedient",
+        "expert recommendations",
+        "successful",
+        "reliable",
+        "long-term partnership"
+      ],
+      "highlights": [
+        {
+          "text": "working with Saponaro, Inc. for over thirty years",
+          "sentiment": "positive"
+        },
+        {
+          "text": "always been thorough and expedient",
+          "sentiment": "positive"
+        },
+        {
+          "text": "We have had great success with the experts they have recommended",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Saponaro, Inc. maintains an excellent reputation built on three decades of thorough, efficient expert services and successful case outcomes for legal firms."
+    }
+  }
+]

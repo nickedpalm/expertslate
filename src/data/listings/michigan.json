@@ -1,0 +1,177 @@
+[
+  {
+    "slug": "hoffer-sheremet-plc-michigan",
+    "name": "Hoffer & Sheremet, PLC",
+    "city": "michigan",
+    "state": "MI",
+    "address": "Not provided",
+    "lat": 42.33136,
+    "lng": -83.0520837,
+    "phone": "(616) 278-0888",
+    "website": "https://hoffersheremet.com",
+    "email": "info@hoffersheremet.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Medical malpractice law firm specializing in expert witness services with a stable of highly qualified medical experts",
+    "certifications": [],
+    "services": [
+      "Medical malpractice expert witnesses",
+      "Medical expert referrals"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:18",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "grateful",
+        "professional",
+        "available",
+        "helpful",
+        "quick response",
+        "reliable"
+      ],
+      "highlights": [
+        {
+          "text": "I am beyond grateful for the help I received from both Aubri and Stephanie",
+          "sentiment": "positive"
+        },
+        {
+          "text": "always available to help quickly and with a high level of professionalism",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I would recommend them time and time again",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Hoffer & Sheremet, PLC receives overwhelmingly positive sentiment with clients praising the exceptional professionalism, availability, and responsiveness of staff members Aubri and Stephanie."
+    }
+  },
+  {
+    "slug": "mike-wins-personal-injury-law-michigan",
+    "name": "Mike Wins Personal Injury Law",
+    "city": "michigan",
+    "state": "MI",
+    "address": "Not provided",
+    "lat": 42.33136,
+    "lng": -83.0520837,
+    "phone": "(855) 694-9467",
+    "website": "https://www.855mikewins.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Personal injury law firm with trusted expert witnesses specializing in accident reconstruction, traffic safety, and technical accident investigation",
+    "certifications": [],
+    "services": [
+      "Accident-scene reconstruction",
+      "Traffic safety experts",
+      "Technical accident investigation",
+      "Personal injury expert witnesses"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:18",
+    "sentiment": null
+  },
+  {
+    "slug": "round-table-group-michigan",
+    "name": "Round Table Group",
+    "city": "michigan",
+    "state": "MI",
+    "address": "Not provided",
+    "lat": 42.33136,
+    "lng": -83.0520837,
+    "phone": "Not provided",
+    "website": "https://www.roundtablegroup.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Expert witness referral service specializing in Michigan expert witnesses with 25 years of experience",
+    "certifications": [],
+    "services": [
+      "Expert witness referrals",
+      "Expert witness placement"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:18",
+    "sentiment": null
+  },
+  {
+    "slug": "saponaro-inc-michigan",
+    "name": "Saponaro, Inc.",
+    "city": "michigan",
+    "state": "MI",
+    "address": "Not provided",
+    "lat": 42.33136,
+    "lng": -83.0520837,
+    "phone": "Not provided",
+    "website": "https://www.saponaroinc.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Full-service expert witness provider offering professional expert witnesses, in-depth case evaluations, and peer review services",
+    "certifications": [],
+    "services": [
+      "Expert witness services",
+      "Case evaluations",
+      "Peer review"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:18",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "thorough",
+        "expedient",
+        "expert recommendations",
+        "successful outcomes",
+        "reliable",
+        "long-term partnership"
+      ],
+      "highlights": [
+        {
+          "text": "working with Saponaro, Inc. for over thirty years",
+          "sentiment": "positive"
+        },
+        {
+          "text": "always been thorough and expedient",
+          "sentiment": "positive"
+        },
+        {
+          "text": "We have had great success with the experts they have recommended",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Saponaro, Inc. maintains an excellent reputation built on three decades of thorough, timely expert services and consistently successful case outcomes."
+    }
+  }
+]

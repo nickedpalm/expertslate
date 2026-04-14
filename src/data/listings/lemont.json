@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "theodore-j-hogan-associates-inc-lemont",
+    "name": "Theodore J. Hogan & Associates, Inc.",
+    "city": "lemont",
+    "state": "IL",
+    "address": "",
+    "lat": 41.6737149,
+    "lng": -88.0016263,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Expert analyses of safety & health hazards including industrial hygiene, safety, chemical exposures, workplace injuries, OSHA compliance.",
+    "certifications": [],
+    "services": [
+      "Industrial Hygiene",
+      "Safety",
+      "OSHA Compliance",
+      "Chemical Exposures"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:25",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "riskpro-insurance-services-inc-bend",
+    "name": "RiskPro Insurance Services, Inc",
+    "city": "bend",
+    "state": "OR",
+    "address": "1985 NW Perspective Drive, Bend, OR 97703",
+    "lat": 44.0856005,
+    "lng": -121.3388721,
+    "phone": "530-891-8100",
+    "website": "www.fas-oregon.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Insurance expert witness services covering economic losses, financial damages, wrongful death, breach of contract, fraud, and financial elder abuse.",
+    "certifications": [],
+    "services": [
+      "insurance expert testimony",
+      "financial damages analysis",
+      "fraud investigations"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:30",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "slug": "atlanta-engineering-services-atlanta",
+    "name": "Atlanta Engineering Services",
+    "city": "Atlanta",
+    "state": "GA",
+    "address": "",
+    "lat": 33.7544657,
+    "lng": -84.3898151,
+    "phone": "7703161720",
+    "website": "https://www.atlantaeng.com",
+    "email": "ela@atlantaeng.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Professional engineers and hydrologists offering expert witness services for individuals, attorneys, and insurance industry in engineering and hydrology cases.",
+    "certifications": [],
+    "services": [
+      "engineering expert witness",
+      "hydrology expert witness",
+      "demonstrative exhibits"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:45",
+    "sentiment": null
+  },
+  {
+    "slug": "engel-engel-llp-atlanta",
+    "name": "Engel & Engel, LLP",
+    "city": "Atlanta",
+    "state": "GA",
+    "address": "",
+    "lat": 33.7544657,
+    "lng": -84.3898151,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Accounting firm specializing in business damages, fraud investigations, economic damages, business valuation, bankruptcy, and litigation support.",
+    "certifications": [],
+    "services": [
+      "business damages",
+      "fraud investigations",
+      "economic damages",
+      "business valuation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:45",
+    "sentiment": null
+  },
+  {
+    "slug": "jl-sutherland-associates-inc-atlanta",
+    "name": "J.L. Sutherland & Associates, Inc.",
+    "city": "Atlanta",
+    "state": "GA",
+    "address": "",
+    "lat": 33.7544657,
+    "lng": -84.3898151,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides expertise in business damages, economics, data analytics, technology, AI, machine learning, and related fields for litigation.",
+    "certifications": [],
+    "services": [
+      "business damages",
+      "economics",
+      "data analytics",
+      "AI and machine learning"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:45",
+    "sentiment": null
+  },
+  {
+    "slug": "the-law-offices-of-sam-maguire-atlanta",
+    "name": "The Law Offices of Sam Maguire",
+    "city": "Atlanta",
+    "state": "GA",
+    "address": "",
+    "lat": 33.7544657,
+    "lng": -84.3898151,
+    "phone": "1404257888",
+    "website": "https://www.sammaguire.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Real estate law firm providing expert witness services in escrow, title insurance, and land title industry standards with over 20 years experience.",
+    "certifications": [],
+    "services": [
+      "real estate expert witness",
+      "title insurance",
+      "escrow disputes"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:45",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "efficiency",
+        "integrity",
+        "professional",
+        "superior service",
+        "dedicated",
+        "reliable"
+      ],
+      "highlights": [
+        {
+          "text": "The Law Offices of Sam Maguire, Jr. are simply the BEST!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I have enjoyed the efficiency and integrity of the Sam Maguire Law practice.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "White Glove Service is an understatement!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "His staff is fantastic and things went off without a hitch.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "The Law Offices of Sam Maguire has earned an exceptionally positive reputation with consistently high praise from long-term professional clients for superior service, integrity, and dedication."
+    }
+  }
+]

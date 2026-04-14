@@ -1,0 +1,170 @@
+[
+  {
+    "slug": "expedient-medicolegal-services-los-angeles",
+    "name": "Expedient Medicolegal Services",
+    "city": "Los Angeles",
+    "state": "CA",
+    "address": "",
+    "lat": 34.0536909,
+    "lng": -118.242766,
+    "phone": "",
+    "website": "https://expedientmedicolegal.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides expert witness services through a network of over 260 board-certified physicians across 35 specialties in California, offering timely evaluations for legal cases.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:43:55",
+    "sentiment": null
+  },
+  {
+    "slug": "litili-group-los-angeles",
+    "name": "LITILI Group",
+    "city": "Los Angeles",
+    "state": "CA",
+    "address": "",
+    "lat": 34.0536909,
+    "lng": -118.242766,
+    "phone": "1775465499",
+    "website": "https://litiligroup.com",
+    "email": "info@litiligroup.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Expert witness provider for personal injury cases, working with attorneys across California with nearly 20 years of experience.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:43:55",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "expert witnesses",
+        "trustworthy",
+        "efficient",
+        "experienced",
+        "reliable",
+        "on-time"
+      ],
+      "highlights": [
+        {
+          "text": "LITILI has consistently provided highly defensible expert witnesses for many of our cases.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Expert witnesses that are good are hard to find but LITILI has more experienced ones than we've ever seen.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Everytime we are in a bind and need a witness, LITILI pulls through and provides us exactly who we need.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "LITILI's experts always deliver on time and on schedule.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "LITILI Group has overwhelmingly positive sentiment with clients consistently praising their expert witness selection, reliability, efficiency, and ability to meet urgent legal needs with experienced professionals."
+    }
+  },
+  {
+    "slug": "the-mchard-firm-los-angeles",
+    "name": "The McHard Firm",
+    "city": "Los Angeles",
+    "state": "CA",
+    "address": "",
+    "lat": 34.0536909,
+    "lng": -118.242766,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Expert witness services in police practices, procedures, misconduct, use of force, investigations, false confessions, and civil rights violations.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:43:55",
+    "sentiment": null
+  },
+  {
+    "slug": "timothy-d-mcgonigle-law-los-angeles",
+    "name": "Timothy D. McGonigle Law",
+    "city": "Los Angeles",
+    "state": "CA",
+    "address": "",
+    "lat": 34.0536909,
+    "lng": -118.242766,
+    "phone": "1-800-713-5260",
+    "website": "https://www.mcgoniglelaw.com",
+    "email": "information@mcgoniglelaw.net",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Expert witness testimony in legal malpractice, attorney fee disputes, ethics, billing practices, and professional conduct with over 40 years of experience.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:43:55",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "responsive",
+        "kind and honest",
+        "excellent trial attorney",
+        "empathetic",
+        "personal service"
+      ],
+      "highlights": [
+        {
+          "text": "He is a kind man, gentle, honest and care about his client. He really did a terrific job!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I was absolutely thrilled with the settlement they got me for my claim. Highly recommended!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "She is professional knowledgeable empathetic and so quick to respond!!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They were able to help us navigate a complex legal situation and offered us personal service and expertise",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Timothy D. McGonigle Law has an exceptionally positive reputation with clients praising the firm's professionalism, responsiveness, expertise, and compassionate client service across all reviews."
+    }
+  }
+]

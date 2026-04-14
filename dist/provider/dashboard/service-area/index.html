@@ -1,0 +1,174 @@
+<!DOCTYPE html><html lang="en" dir="ltr"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="sitemap" href="/sitemap-index.xml"><link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex, nofollow"><title>Service Area — ExpertSlate</title><link rel="preload" href="/_astro/inter-latin-wght-normal.BgVq2Tq4.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/_astro/billing.CalRQ4yJ.css">
+<link rel="stylesheet" href="/_astro/billing.CXLClESL.css"></head> <body> <!-- Loading overlay --> <div id="dash-loading" class="dash-loading"> <div style="text-align:center"> <div class="dash-spinner" style="margin:0 auto 12px"></div> <p style="font-size:14px;color:#6b7280">Loading dashboard...</p> </div> </div> <!-- Dashboard layout (hidden until auth verified) --> <div id="dash-app" class="dash-layout" style="display:none"> <!-- Mobile top bar --> <div class="dash-mobile-bar"> <a href="/" class="dash-logo"><img src="/logo-dark.png" alt="Dashboard" style="height:28px;width:auto;"></a> <button class="dash-hamburger" id="dash-menu-toggle" aria-label="Open menu"> <span></span><span></span><span></span> </button> </div> <!-- Mobile overlay --> <div class="dash-overlay" id="dash-overlay"></div> <aside class="dash-sidebar" id="dash-sidebar"> <button class="dash-sidebar-close" id="dash-sidebar-close" aria-label="Close menu">&times;</button> <a href="/" class="dash-logo"><img src="/logo-dark.png" alt="Dashboard" style="height:28px;width:auto;"></a> <div class="dash-section">Dashboard</div> <a class="dash-nav-item " href="/provider/dashboard/"> <span class="icon">&#x1f4ca;</span> Overview
+</a> <a class="dash-nav-item " href="/provider/dashboard/quotes/"> <span class="icon">&#x1f4e9;</span> Quote Requests
+<span id="nav-quotes-badge" class="badge" style="display:none"></span> </a> <a class="dash-nav-item " href="/provider/dashboard/reviews/"> <span class="icon">&#x2b50;</span> Reviews
+</a> <div class="dash-section">Your Listing</div> <a class="dash-nav-item " href="/provider/dashboard/profile/"> <span class="icon">&#x1f3e2;</span> Edit Profile
+</a> <a class="dash-nav-item " href="/provider/dashboard/photos/"> <span class="icon">&#x1f4f7;</span> Photos
+</a> <a class="dash-nav-item active" href="/provider/dashboard/service-area/"> <span class="icon">&#x1f5fa;&#xfe0f;</span> Service Area
+</a> <a id="nav-view-listing" class="dash-nav-item" href="#" target="_blank"> <span class="icon">&#x1f441;&#xfe0f;</span> View Live Listing
+</a> <div class="dash-section">Account</div> <a class="dash-nav-item " href="/provider/dashboard/billing/"> <span class="icon">&#x1f4b3;</span> Billing
+</a> <a class="dash-nav-item " href="/provider/dashboard/settings/"> <span class="icon">&#x2699;&#xfe0f;</span> Settings
+</a> <div class="dash-sidebar-bottom"> <div class="dash-user"> <div class="dash-avatar" id="nav-avatar">?</div> <div> <div class="dash-user-name" id="nav-user-name">Loading...</div> <div class="dash-user-plan" id="nav-user-plan">Free Plan</div> </div> </div> </div> </aside> <main class="dash-main">  <div class="dash-topbar"> <div> <h1>Service Area</h1> <div class="dash-topbar-sub">Define where you provide expert witness services.</div> </div> <button id="save-area-btn" class="dash-btn dash-btn-primary">Save Changes</button> </div> <div id="save-area-banner" style="display:none;background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46;padding:12px 20px;border-radius:12px;font-size:14px;font-weight:600;margin-bottom:20px;text-align:center"></div> <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:28px"> <!-- Primary location --> <div class="dash-card"> <div class="dash-card-header"><h2>Primary Location</h2></div> <div class="dash-card-body"> <div style="display:flex;flex-direction:column;gap:14px"> <div> <label style="font-size:13px;font-weight:600;color:#374151;display:block;margin-bottom:6px">Coverage Area Description</label> <input type="text" id="area-coverage" class="dash-input" placeholder="e.g., Greater New York City metro"> </div> <div> <label style="font-size:13px;font-weight:600;color:#374151;display:block;margin-bottom:6px">City / State</label> <input type="text" id="area-location" class="dash-input" placeholder="e.g., New York, NY" readonly style="background:#f9fafb"> </div> </div> </div> </div> <!-- Service radius --> <div class="dash-card"> <div class="dash-card-header"><h2>Service Radius</h2></div> <div class="dash-card-body" style="text-align:center"> <div style="font-size:48px;font-weight:800;color:#2563eb;margin-bottom:8px" id="radius-display">60</div> <div style="font-size:14px;color:#6b7280;margin-bottom:20px">miles</div> <input type="range" id="radius-slider" min="10" max="150" value="60" style="width:100%;accent-color:#2563eb"> <div style="display:flex;justify-content:space-between;font-size:11px;color:#9ca3af;margin-top:4px"> <span>10 mi</span><span>150 mi</span> </div> </div> </div> </div>  <div class="dash-card" style="margin-bottom:20px"> <div class="dash-card-header"><h2>Availability</h2></div> <div class="dash-card-body"> <div style="display:flex;gap:8px;margin-bottom:20px"> <button class="day-btn active" data-day="mon" style="flex:1;padding:10px;border-radius:8px;font-size:13px;font-weight:600;background:#2563eb;color:#fff;border:none;cursor:pointer">Mon</button> <button class="day-btn active" data-day="tue" style="flex:1;padding:10px;border-radius:8px;font-size:13px;font-weight:600;background:#2563eb;color:#fff;border:none;cursor:pointer">Tue</button> <button class="day-btn active" data-day="wed" style="flex:1;padding:10px;border-radius:8px;font-size:13px;font-weight:600;background:#2563eb;color:#fff;border:none;cursor:pointer">Wed</button> <button class="day-btn active" data-day="thu" style="flex:1;padding:10px;border-radius:8px;font-size:13px;font-weight:600;background:#2563eb;color:#fff;border:none;cursor:pointer">Thu</button> <button class="day-btn active" data-day="fri" style="flex:1;padding:10px;border-radius:8px;font-size:13px;font-weight:600;background:#2563eb;color:#fff;border:none;cursor:pointer">Fri</button> <button class="day-btn" data-day="sat" style="flex:1;padding:10px;border-radius:8px;font-size:13px;font-weight:600;background:#f3f4f6;color:#6b7280;border:none;cursor:pointer">Sat</button> <button class="day-btn" data-day="sun" style="flex:1;padding:10px;border-radius:8px;font-size:13px;font-weight:600;background:#f3f4f6;color:#6b7280;border:none;cursor:pointer">Sun</button> </div> <div style="display:flex;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid #f3f4f6"> <div> <div style="font-size:14px;font-weight:600;color:#1a1a2e">Rush availability</div> <div style="font-size:12px;color:#6b7280">Accept last-minute bookings (< 48 hours notice)</div> </div> <label class="dash-toggle"><input type="checkbox" id="rush-toggle"><span class="dash-toggle-slider"></span></label> </div> <div style="background:#eff6ff;border-radius:10px;padding:12px 16px;margin-top:12px"> <p style="font-size:12px;color:#1e40af;font-weight:500">&#x1f4a1; Providers with rush availability get <strong>40% more quote requests</strong> on average.</p> </div> </div> </div>  <div class="dash-card"> <div class="dash-card-header"><h2>Travel Policy</h2></div> <div class="dash-card-body"> <textarea id="travel-policy" class="dash-input" rows="4" placeholder="Describe your travel policy. E.g., 'Travel within 60 miles included. Mileage fee of $0.65/mile beyond that. Overnight travel available with advance notice.'"></textarea> <div style="display:flex;align-items:center;justify-content:space-between;margin-top:14px"> <div style="font-size:13px;color:#374151;font-weight:500">Show travel policy on listing</div> <label class="dash-toggle"><input type="checkbox" checked><span class="dash-toggle-slider"></span></label> </div> </div> </div> <script>
+    window.addEventListener('dash-ready', async function() {
+      var slug = window.dashState.currentSlug;
+
+      // Load existing data
+      try {
+        var resp = await fetch('/api/provider/listing?slug=' + slug, { credentials: 'include' });
+        if (resp.ok) {
+          var result = await resp.json();
+          var d = result.data || {};
+          if (d.coverage_area) document.getElementById('area-coverage').value = d.coverage_area;
+          if (d.service_radius) {
+            document.getElementById('radius-slider').value = d.service_radius;
+            document.getElementById('radius-display').textContent = d.service_radius;
+          }
+          if (d.rush_available) document.getElementById('rush-toggle').checked = true;
+          if (d.travel_policy) document.getElementById('travel-policy').value = d.travel_policy;
+          // Populate city/state from listing data
+          var cityState = [d.city, d.state].filter(Boolean).join(', ');
+          if (cityState) document.getElementById('area-location').value = cityState;
+          if (d.availability_days && Array.isArray(d.availability_days)) {
+            document.querySelectorAll('.day-btn').forEach(function(btn) {
+              var day = btn.getAttribute('data-day');
+              var active = d.availability_days.indexOf(day) !== -1;
+              if (active) {
+                btn.classList.add('active');
+                btn.style.background = '#2563eb'; btn.style.color = '#fff';
+              } else {
+                btn.classList.remove('active');
+                btn.style.background = '#f3f4f6'; btn.style.color = '#6b7280';
+              }
+            });
+          }
+        }
+      } catch(e) {}
+
+      // Radius slider
+      var slider = document.getElementById('radius-slider');
+      var display = document.getElementById('radius-display');
+      slider.addEventListener('input', function() { display.textContent = this.value; });
+
+      // Day toggles
+      document.querySelectorAll('.day-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          this.classList.toggle('active');
+          if (this.classList.contains('active')) {
+            this.style.background = '#2563eb'; this.style.color = '#fff';
+          } else {
+            this.style.background = '#f3f4f6'; this.style.color = '#6b7280';
+          }
+        });
+      });
+
+      // Save — all fields
+      document.getElementById('save-area-btn').addEventListener('click', async function() {
+        var btn = this;
+        var banner = document.getElementById('save-area-banner');
+        btn.textContent = 'Saving...'; btn.disabled = true;
+
+        var activeDays = [];
+        document.querySelectorAll('.day-btn.active').forEach(function(b) {
+          activeDays.push(b.getAttribute('data-day'));
+        });
+
+        var payload = {
+          slug: slug,
+          coverage_area: document.getElementById('area-coverage').value.trim(),
+          service_radius: parseInt(document.getElementById('radius-slider').value),
+          availability_days: activeDays,
+          rush_available: document.getElementById('rush-toggle').checked,
+          travel_policy: document.getElementById('travel-policy').value.trim(),
+        };
+
+        try {
+          var resp = await fetch('/api/provider/listing', { method:'PUT', headers:{'Content-Type':'application/json'}, credentials:'include', body:JSON.stringify(payload) });
+          if (resp.ok) {
+            banner.textContent = 'Service area saved!';
+            banner.style.background = '#ecfdf5'; banner.style.color = '#065f46'; banner.style.border = '1px solid #a7f3d0';
+            banner.style.display = 'block';
+            setTimeout(function() { banner.style.display = 'none'; }, 3000);
+          } else {
+            banner.textContent = 'Failed to save. Please try again.';
+            banner.style.background = '#fef2f2'; banner.style.color = '#991b1b'; banner.style.border = '1px solid #fecaca';
+            banner.style.display = 'block';
+            setTimeout(function() { banner.style.display = 'none'; }, 4000);
+          }
+        } catch(e) {
+          banner.textContent = 'Network error. Please try again.';
+          banner.style.background = '#fef2f2'; banner.style.color = '#991b1b'; banner.style.border = '1px solid #fecaca';
+          banner.style.display = 'block';
+          setTimeout(function() { banner.style.display = 'none'; }, 4000);
+        }
+        btn.textContent = 'Save Changes'; btn.disabled = false;
+      });
+    });
+  </script>  </main> </div> <script>
+      // Global dashboard auth + state
+      window.dashState = {
+        provider: null,
+        listings: [],
+        currentSlug: null,
+        listingData: {},
+      };
+
+      (async function initDashAuth() {
+        try {
+          var resp = await fetch('/api/auth/session', { credentials: 'include' });
+          var data = await resp.json();
+          if (!data.authenticated) {
+            var params = new URLSearchParams(window.location.search);
+            var listing = params.get('listing');
+            window.location.href = listing
+              ? '/provider/login?listing=' + encodeURIComponent(listing)
+              : '/provider/login';
+            return;
+          }
+          window.dashState.provider = data.provider;
+          window.dashState.listings = data.listings || [];
+
+          var params = new URLSearchParams(window.location.search);
+          window.dashState.currentSlug = params.get('listing') || window.dashState.listings[0] || null;
+
+          // Update sidebar
+          var p = data.provider;
+          var initials = (p.name || p.email || '??').substring(0, 2).toUpperCase();
+          document.getElementById('nav-avatar').textContent = initials;
+          document.getElementById('nav-user-name').textContent = p.name || p.email.split('@')[0];
+
+          if (window.dashState.currentSlug) {
+            document.getElementById('nav-view-listing').href = '/listing/' + window.dashState.currentSlug + '/';
+          }
+
+          // Show app
+          document.getElementById('dash-loading').style.display = 'none';
+          document.getElementById('dash-app').style.display = 'flex';
+
+          // Fire ready event for page-specific scripts
+          window.dispatchEvent(new CustomEvent('dash-ready'));
+        } catch (err) {
+          window.location.href = '/provider/login';
+        }
+      })();
+    </script> <script>
+      // Mobile sidebar toggle
+      (function() {
+        var toggle = document.getElementById('dash-menu-toggle');
+        var sidebar = document.getElementById('dash-sidebar');
+        var overlay = document.getElementById('dash-overlay');
+        var close = document.getElementById('dash-sidebar-close');
+
+        function openMenu() {
+          sidebar.classList.add('open');
+          overlay.classList.add('open');
+        }
+        function closeMenu() {
+          sidebar.classList.remove('open');
+          overlay.classList.remove('open');
+        }
+
+        toggle.addEventListener('click', openMenu);
+        close.addEventListener('click', closeMenu);
+        overlay.addEventListener('click', closeMenu);
+      })();
+    </script> </body> </html>

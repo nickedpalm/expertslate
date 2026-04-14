@@ -1,0 +1,156 @@
+[
+  {
+    "slug": "aaron-t-olson-portland",
+    "name": "Aaron T. Olson",
+    "city": "Portland",
+    "state": "OR",
+    "address": "",
+    "lat": 45.5202471,
+    "lng": -122.674194,
+    "phone": "(971)409-8135",
+    "website": "https://atolson.com",
+    "email": "info@atolson.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Private investigator and expert witness specializing in police practices, human resources, workplace investigations, and consultation for civil and criminal cases.",
+    "certifications": [],
+    "services": [
+      "expert witness on police practices",
+      "HR practices opinions",
+      "investigations"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:30",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "thorough",
+        "professional",
+        "honest",
+        "responsive",
+        "trustworthy",
+        "fair-minded"
+      ],
+      "highlights": [
+        {
+          "text": "I could rely on the thoroughness of both your investigatory process, written report and ability to explain your findings",
+          "sentiment": "positive"
+        },
+        {
+          "text": "He is very thorough, honest, and most importantly he is responsive",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I don't just use him often; I also refer others to him because I have been very impressed with his work",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Thorough. Professional. Fair-minded.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Aaron T. Olson has an exceptionally strong professional reputation with consistently praiseworthy reviews highlighting his thoroughness, honesty, responsiveness, and fair-minded approach to workplace investigations and employee relations consulting."
+    }
+  },
+  {
+    "slug": "stuart-weiss-business-valuations-portland",
+    "name": "Stuart Weiss Business Valuations",
+    "city": "Portland",
+    "state": "OR",
+    "address": "",
+    "lat": 45.5202471,
+    "lng": -122.674194,
+    "phone": "503-223-3142",
+    "website": "www.stuartweiss.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Business valuation expert providing reports on family businesses, lost profits, and economic losses for litigation in civil and criminal matters.",
+    "certifications": [],
+    "services": [
+      "business valuations",
+      "lost profits calculations",
+      "expert witness testimony"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:30",
+    "sentiment": null
+  },
+  {
+    "slug": "the-knowles-group-portland",
+    "name": "The Knowles Group",
+    "city": "Portland",
+    "state": "OR",
+    "address": "",
+    "lat": 45.5202471,
+    "lng": -122.674194,
+    "phone": "236967-2369",
+    "website": "https://www.theknowlesgroup.org/locations/portland/",
+    "email": "eric@theknowlesgroup.org",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Forensic economists providing litigation consulting, expert witness testimony, and economic damage calculations for cases including personal injury, medical malpractice, lost profits, and business valuation.",
+    "certifications": [],
+    "services": [
+      "economic damages calculation",
+      "expert witness testimony",
+      "litigation consulting"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:30",
+    "sentiment": null
+  },
+  {
+    "slug": "truepoint-analytics-portland",
+    "name": "Truepoint Analytics",
+    "city": "Portland",
+    "state": "OR",
+    "address": "",
+    "lat": 45.5202471,
+    "lng": -122.674194,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Forensic accounting firm offering expert witness services in economic losses, lost earnings, wrongful termination, intellectual property, and fraud investigations.",
+    "certifications": [],
+    "services": [
+      "forensic accounting",
+      "economic loss calculations",
+      "expert testimony"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:30",
+    "sentiment": null
+  }
+]

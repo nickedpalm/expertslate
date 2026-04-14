@@ -1,0 +1,96 @@
+[
+  {
+    "slug": "fishman-haygood-llp-new-orleans",
+    "name": "Fishman Haygood LLP",
+    "city": "New Orleans",
+    "state": "LA",
+    "address": "201 St. Charles Avenue, Suite 4600, New Orleans, Louisiana",
+    "lat": 29.9561422,
+    "lng": -90.0733934,
+    "phone": "(504) 586-5252",
+    "website": "https://www.fishmanhaygood.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Law firm providing expert witness testimony, special master services, and litigation support in complex litigation, attorney fee matters, and professional responsibility cases",
+    "certifications": [],
+    "services": [
+      "Expert Witness Testimony",
+      "Special Master Services",
+      "Complex Litigation Support",
+      "Attorney Fee Matters",
+      "Class Settlement Approval"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:38",
+    "sentiment": null
+  },
+  {
+    "slug": "plus1-design-consulting-fritz-embaugh-aia-gc-new-orleans",
+    "name": "Plus1 Design Consulting (Fritz Embaugh, AIA, GC)",
+    "city": "New Orleans",
+    "state": "LA",
+    "address": "",
+    "lat": 29.9561422,
+    "lng": -90.0733934,
+    "phone": "0082420000",
+    "website": "https://www.plus1dc.com",
+    "email": "brendap@plus1dc.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Architectural and construction expert witness services with dual qualifications as architect and contractor, specializing in design and construction defect cases",
+    "certifications": [],
+    "services": [
+      "Architectural Design Defect Evaluations",
+      "Construction Defect Evaluations",
+      "Expert Witness Testimony",
+      "Construction Forensics",
+      "Building Science",
+      "Deposition Testimony",
+      "Narrative Reports"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:38",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "creativity",
+        "attention to detail",
+        "modern design",
+        "brand reflection",
+        "design-build",
+        "terrific experience"
+      ],
+      "highlights": [
+        {
+          "text": "Working with David and Fritz to design-build our IT office was a terrific experience.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "transformed it into a modern workspace that reflected not only our brand but our industry",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Their creativity and attention to detail was impressive.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Plus1 Design Consulting receives exceptional praise for their creative design-build capabilities, attention to detail, and ability to create modern workspaces that authentically reflect client brand and industry identity."
+    }
+  }
+]

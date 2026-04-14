@@ -1,0 +1,63 @@
+[
+  {
+    "slug": "high-swartz-llp-norristown",
+    "name": "High Swartz LLP",
+    "city": "norristown",
+    "state": "PA",
+    "address": "unknown",
+    "lat": 39.7424537,
+    "lng": -75.8645144,
+    "phone": "unknown",
+    "website": "https://highswartz.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Law firm providing expert witness testimony in municipal law, employment law, and complex marital property settlements by firm attorneys.",
+    "certifications": [],
+    "services": [
+      "municipal law expert testimony",
+      "employment law expert witness",
+      "marital property settlements expert"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:32",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "professional",
+        "knowledgeable",
+        "personable",
+        "responsive",
+        "dedicated",
+        "empathetic"
+      ],
+      "highlights": [
+        {
+          "text": "In my trade you never get the best when you want the cheapest... I'm glad I didn't.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Shari does what's best for her client's... explains things in language I can understand",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I cannot express enough how truly grateful I am for her wealth of knowledge, flexibility and dedication",
+          "sentiment": "positive"
+        },
+        {
+          "text": "In the end, High Swartz delivered. They worked with me and proved to be extremely accommodating.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "High Swartz LLP has an excellent reputation with consistently positive reviews praising attorney expertise, personable service, and strong client dedication across estate, family law, immigration, and real estate practices."
+    }
+  }
+]

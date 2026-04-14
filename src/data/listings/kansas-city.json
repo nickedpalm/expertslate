@@ -1,0 +1,185 @@
+[
+  {
+    "slug": "downey-law-group-kansas-city",
+    "name": "Downey Law Group",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "",
+    "lat": 39.100105,
+    "lng": -94.5781416,
+    "phone": "(314) 961-6644",
+    "website": "https://www.downeylawgroup.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides consulting and testifying expert witness services on legal ethics, legal malpractice, legal billing, and related issues.",
+    "certifications": [],
+    "services": [
+      "legal ethics",
+      "legal malpractice",
+      "legal billing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:29",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "knowledgeable",
+        "ethics expertise",
+        "trusted advisor",
+        "non-judgmental",
+        "pragmatic",
+        "experienced"
+      ],
+      "highlights": [
+        {
+          "text": "The Best! When you need to resolve your ethics conundrums, you want an attorney that is going to give you accurate and candid advice built from years of experience.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Mike has the unique ability to listen without being judgmental, perhaps because he has seen and heard it all, and then to develop a proactive path forward.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Mike is looked to across the country for his vast knowledge in the ethical area.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "For Missouri lawyers facing attorney disciplinary actions, Mike Downey is the attorney they turn to for help.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Downey Law Group receives overwhelmingly positive sentiment with unanimous praise for Mike Downey's exceptional expertise in legal ethics, trusted advisory approach, and national reputation as a leading ethics attorney."
+    }
+  },
+  {
+    "slug": "hoffman-clark-kansas-city",
+    "name": "Hoffman Clark",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "",
+    "lat": 39.100105,
+    "lng": -94.5781416,
+    "phone": "1775104041",
+    "website": "https://hoffmanclark.com",
+    "email": "info@hoffmanclark.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "CPA firm offering damages valuation, forensic accounting, lost profits analysis, and expert testimony in commercial litigation and IP matters.",
+    "certifications": [],
+    "services": [
+      "damages valuation",
+      "forensic accounting",
+      "lost profits",
+      "economic damages"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:29",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.85,
+      "keywords": [
+        "strategic accounting",
+        "business advisory",
+        "expertise",
+        "practical approach",
+        "proven methodology",
+        "hands-on services"
+      ],
+      "highlights": [
+        {
+          "text": "strategically focused accounting services that are designed with a practical approach",
+          "sentiment": "positive"
+        },
+        {
+          "text": "hands-on business advisory services that help clients make well-informed management decisions",
+          "sentiment": "positive"
+        },
+        {
+          "text": "proven business problem solving methodology",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Hoffman Clark is presented as a reputable professional services firm offering strategic, hands-on expertise across accounting, business advisory, and specialized claims services with proven methodologies."
+    }
+  },
+  {
+    "slug": "rehab-pro-assessment-and-consultation-kansas-city",
+    "name": "Rehab Pro Assessment and Consultation",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "400 Chesterfield Center, St. Louis, MO 63017",
+    "lat": 38.6518093,
+    "lng": -90.5616988,
+    "phone": "314-887-3012",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Employment and life care planning expert witness services, including rehabilitation assessments and consultations.",
+    "certifications": [],
+    "services": [
+      "employment",
+      "rehabilitation",
+      "life care planning"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:29",
+    "sentiment": null
+  },
+  {
+    "slug": "ssp-vehicle-litigation-services-kansas-city",
+    "name": "SSP Vehicle Litigation Services",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "",
+    "lat": 39.100105,
+    "lng": -94.5781416,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Auto, RV & commercial truck legal expert witness services including appraisal, valuation, failure analysis, and litigation support.",
+    "certifications": [],
+    "services": [
+      "automotive appraisal",
+      "trucking",
+      "failure analysis",
+      "commercial vehicles",
+      "RV"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:29",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "tps-consulting-engineers-ltd-green-bay",
+    "name": "TPS Consulting Engineers, Ltd.",
+    "city": "green-bay",
+    "state": "WI",
+    "address": "",
+    "lat": 44.5126379,
+    "lng": -88.0125794,
+    "phone": "9203370500",
+    "website": "https://www.tpseng.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Engineering consultation and expert witness testimony for plaintiff and defense in state and federal courts, including investigations and product design analysis.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:23",
+    "sentiment": null
+  }
+]

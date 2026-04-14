@@ -1,0 +1,124 @@
+[
+  {
+    "slug": "forensisgroup-oklahoma-city",
+    "name": "ForensisGroup",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "address": "",
+    "lat": 35.4729886,
+    "lng": -97.5170536,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides highly qualified expert witnesses and consultants to law firms, businesses, insurance companies, and government entities nationwide, including Oklahoma.",
+    "certifications": [],
+    "services": [
+      "expert witness referrals",
+      "consulting",
+      "litigation support"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:59",
+    "sentiment": null
+  },
+  {
+    "slug": "litili-group-inc-oklahoma-city",
+    "name": "LITILI Group, Inc.",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "address": "",
+    "lat": 35.4729886,
+    "lng": -97.5170536,
+    "phone": "1775465499",
+    "website": "https://litiligroup.com",
+    "email": "info@litiligroup.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Leading provider of highly credentialed expert witnesses for litigation cases across industries and specialties, including medical experts. Serves Oklahoma City, Tulsa, Norman, Edmond, and nearby regions.",
+    "certifications": [],
+    "services": [
+      "medical expert witnesses",
+      "expert witness referrals",
+      "litigation support"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:59",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "expert witnesses",
+        "reliable",
+        "experienced",
+        "efficient",
+        "trustworthy",
+        "on-time delivery"
+      ],
+      "highlights": [
+        {
+          "text": "LITILI has consistently provided highly defensible expert witnesses for many of our cases.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Expert witnesses that are good are hard to find but LITILI has more experienced ones than we've ever seen.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Everytime we are in a bind and need a witness, LITILI pulls through and provides us exactly who we need.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "LITILI's experts always deliver on time and on schedule.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "LITILI Group, Inc. receives overwhelmingly positive sentiment from legal and professional clients who consistently praise their expert witness services for reliability, experience, efficiency, and consistent on-time delivery."
+    }
+  },
+  {
+    "slug": "round-table-group-oklahoma-city",
+    "name": "Round Table Group",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "address": "",
+    "lat": 35.4729886,
+    "lng": -97.5170536,
+    "phone": "202-908-4500",
+    "website": "https://www.roundtablegroup.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Trusted expert witness referral service for Oklahoma cases, operating for 25 years.",
+    "certifications": [],
+    "services": [
+      "expert witness referrals",
+      "litigation consulting"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:59",
+    "sentiment": null
+  }
+]

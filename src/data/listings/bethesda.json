@@ -1,0 +1,94 @@
+[
+  {
+    "slug": "cbm-cpa-bethesda",
+    "name": "CBM CPA",
+    "city": "bethesda",
+    "state": "MD",
+    "address": "",
+    "lat": 38.9812726,
+    "lng": -77.1233587,
+    "phone": "",
+    "website": "https://www.cbmcpa.com/services/divorce-financial-planning/litigation-support/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Accounting firm offering litigation support and expert witness testimony on financial matters and documented agreements in court cases.",
+    "certifications": [],
+    "services": [
+      "litigation support",
+      "forensic accounting",
+      "expert witness testimony",
+      "divorce financial planning"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:23",
+    "sentiment": null
+  },
+  {
+    "slug": "strickler-platnick-hatfield-bethesda",
+    "name": "Strickler, Platnick & Hatfield",
+    "city": "bethesda",
+    "state": "MD",
+    "address": "",
+    "lat": 38.9812726,
+    "lng": -77.1233587,
+    "phone": "1775854853",
+    "website": "https://www.modernfamilylawfirm.com/family-law/special-circumstances/expert-witness-services/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Family law firm providing expert witness services in family law cases.",
+    "certifications": [],
+    "services": [
+      "expert witness in family law",
+      "strategic use of experts in cases"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:23",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "client care",
+        "professional",
+        "skilled attorneys",
+        "compassionate",
+        "responsive",
+        "thorough"
+      ],
+      "highlights": [
+        {
+          "text": "They truly care about their clients and work hard to help resolve your situation.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "There is no other practice in the DMV that even comes close to this team.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They are conscientious, family-first, and complete superstars.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Geoff's team exhibited exceptional professionalism, skill, and compassion.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Strickler, Platnick & Hatfield receives overwhelmingly positive sentiment with unanimous 5-star reviews praising their client-centered approach, legal expertise, compassion, and responsiveness in family law matters."
+    }
+  }
+]

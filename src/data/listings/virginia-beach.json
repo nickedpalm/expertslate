@@ -1,0 +1,267 @@
+[
+  {
+    "slug": "expert-institute-virginia-beach",
+    "name": "Expert Institute",
+    "city": "Virginia Beach",
+    "state": "VA",
+    "address": "",
+    "lat": 36.8496579,
+    "lng": -75.9760751,
+    "phone": "888-858-9511",
+    "website": "https://www.expertinstitute.com",
+    "email": "info@expertinstitute.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides vetted medical expert witnesses in Virginia for cases involving oncology, geriatrics, physician assistants, and more.[4]",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:11",
+    "sentiment": null
+  },
+  {
+    "slug": "expertpages-virginia-beach",
+    "name": "ExpertPages",
+    "city": "Virginia Beach",
+    "state": "VA",
+    "address": "",
+    "lat": 36.8496579,
+    "lng": -75.9760751,
+    "phone": "2026041016",
+    "website": "https://www.expertpages.com",
+    "email": "admin@expertpages.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Directory to search and connect with expert witness professionals in Virginia.[9]",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:11",
+    "sentiment": {
+      "label": "negative",
+      "score": 0.1,
+      "keywords": [
+        "no results",
+        "search failure",
+        "unavailable",
+        "not found"
+      ],
+      "highlights": [
+        {
+          "text": "Sorry, we did not find any results for your search.",
+          "sentiment": "negative"
+        }
+      ],
+      "summary": "ExpertPages appears to have no available reviews or search results, indicating either a lack of online presence or service unavailability."
+    }
+  },
+  {
+    "slug": "ims-legal-strategies-virginia-beach",
+    "name": "IMS Legal Strategies",
+    "city": "Virginia Beach",
+    "state": "VA",
+    "address": "",
+    "lat": 36.8496579,
+    "lng": -75.9760751,
+    "phone": "8778388464",
+    "website": "https://imslegal.com",
+    "email": "contactus@imslegal.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Medical expert witness referral service with 650+ licensed, board-certified experts across 220+ specialties for injury cases in Virginia. Handles case management, expert selection, and engagement.[6]",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:11",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "best-in-class",
+        "expert matching",
+        "trial support",
+        "impactful graphics",
+        "efficient",
+        "multi-million dollar verdicts"
+      ],
+      "highlights": [
+        {
+          "text": "IMS is far and away the best. I can't imagine trying a case without IMS as part of my trial team.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "IMS was a major factor in a trial resulting in a multi-million-dollar verdict.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Nobody is better than IMS. They are the best in the business and fantastic people.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "The IMS team was a pleasure to work with and helped bring home the verdict.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "IMS Legal Strategies receives overwhelmingly positive sentiment from high-level attorneys at major law firms, consistently praised as the industry leader in trial support, expert matching, and case outcomes."
+    }
+  },
+  {
+    "slug": "jurispro-virginia-beach",
+    "name": "JurisPro",
+    "city": "Virginia Beach",
+    "state": "VA",
+    "address": "",
+    "lat": 36.8496579,
+    "lng": -75.9760751,
+    "phone": "2019031514",
+    "website": "https://www.jurispro.com",
+    "email": "info@JurisPro.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Online directory of expert witnesses and consultants in Virginia across categories like vocational evaluation, rehabilitation, business, financial, and marketing. Includes firms like Consolidated Consultants and ForensisGroup.[2][3]",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:11",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "user-friendly",
+        "qualified experts",
+        "case retention",
+        "marketing effectiveness",
+        "professional network",
+        "high quality"
+      ],
+      "highlights": [
+        {
+          "text": "best organized, most technically advanced and most user-friendly website",
+          "sentiment": "positive"
+        },
+        {
+          "text": "will pay for my listing on JurisPro for the rest of my career",
+          "sentiment": "positive"
+        },
+        {
+          "text": "JurisPro should be the first choice of legal professionals who seek qualified experts",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I have received many inquiries from attorneys as a result of listing on JurisPro",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "JurisPro has overwhelmingly positive sentiment with expert witnesses and law firms praising its user-friendly platform, effective marketing capabilities, and proven success in generating quality case leads and client retention."
+    }
+  },
+  {
+    "slug": "mednick-associates-virginia-beach",
+    "name": "Mednick Associates",
+    "city": "Virginia Beach",
+    "state": "VA",
+    "address": "",
+    "lat": 36.8496579,
+    "lng": -75.9760751,
+    "phone": "1756235074",
+    "website": "https://mednickassociates.com",
+    "email": "billing@mednickassociates.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Veteran-owned firm providing elite medical experts for litigation, including drafting Nexus Letters for VA cases. Experts versed in VA matters.[10]",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:11",
+    "sentiment": null
+  },
+  {
+    "slug": "round-table-group-virginia-beach",
+    "name": "Round Table Group",
+    "city": "Virginia Beach",
+    "state": "VA",
+    "address": "",
+    "lat": 36.8496579,
+    "lng": -75.9760751,
+    "phone": "202-908-4500",
+    "website": "https://www.roundtablegroup.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Trusted expert witness referral service for 25 years, connecting clients with Virginia experts across various fields.[8]",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:11",
+    "sentiment": null
+  },
+  {
+    "slug": "seak-inc-virginia-beach",
+    "name": "SEAK, Inc.",
+    "city": "Virginia Beach",
+    "state": "VA",
+    "address": "",
+    "lat": 36.8496579,
+    "lng": -75.9760751,
+    "phone": "",
+    "website": "https://www.seakexperts.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Expert witness directory listing real estate and other specialty experts in Virginia, including professionals like Mr. Dalkowski with 45+ years in real estate valuations, litigation support, and brokerage across 30 states.[1]",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:11",
+    "sentiment": null
+  }
+]

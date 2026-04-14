@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "grayhawk-safety-health-consulting-company-benton",
+    "name": "Grayhawk Safety & Health Consulting Company",
+    "city": "benton",
+    "state": "KY",
+    "address": "Not provided",
+    "lat": 36.8572781,
+    "lng": -88.350315,
+    "phone": "Not available",
+    "website": "Not provided",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "OSHA, safety, and industrial accident expert witness services",
+    "certifications": [],
+    "services": [
+      "OSHA Expert Testimony",
+      "Industrial Accidents",
+      "Safety Audits",
+      "Loss Control",
+      "OSHA Training"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:53",
+    "sentiment": null
+  }
+]

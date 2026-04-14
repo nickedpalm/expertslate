@@ -1,0 +1,139 @@
+[
+  {
+    "slug": "the-bero-group-milwaukee",
+    "name": "The BERO Group",
+    "city": "Milwaukee",
+    "state": "WI",
+    "address": "",
+    "lat": 43.0386475,
+    "lng": -87.9090751,
+    "phone": "262-522-7931",
+    "website": "https://www.berogroup.com",
+    "email": "info@berogroup.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Accountants providing expert witness testimony in economic damages cases nationwide, with litigation support and virtual testimony experience.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:23",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "professionalism",
+        "expertise",
+        "thorough",
+        "experienced",
+        "detail-oriented",
+        "reliable"
+      ],
+      "highlights": [
+        {
+          "text": "Extremely grateful for their expertise, thorough in-depth approach, experience, and professionalism",
+          "sentiment": "positive"
+        },
+        {
+          "text": "appreciated the time they took to understand the project, its detail, intricacies, and complexity",
+          "sentiment": "positive"
+        },
+        {
+          "text": "We were delighted to work with Jim McGovern and Jack Lazarczyk",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "The BERO Group receives exceptional praise for their professional expertise, meticulous attention to detail, and exceptional service quality on complex audit projects."
+    }
+  },
+  {
+    "slug": "the-madison-group-milwaukee",
+    "name": "The Madison Group",
+    "city": "Milwaukee",
+    "state": "WI",
+    "address": "",
+    "lat": 43.0386475,
+    "lng": -87.9090751,
+    "phone": "(608) 231-1907",
+    "website": "https://madisongroup.com",
+    "email": "info@madisongroup.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides professional expert witness testimony for legal cases regarding plastics and materials.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:23",
+    "sentiment": null
+  },
+  {
+    "slug": "wisconsin-medical-group-milwaukee",
+    "name": "Wisconsin Medical Group",
+    "city": "Milwaukee",
+    "state": "WI",
+    "address": "",
+    "lat": 43.0386475,
+    "lng": -87.9090751,
+    "phone": "1132633353",
+    "website": "https://www.wisconsinmedicalgroup.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Board-certified doctors offering independent medical exams, reports, and expert witness services for personal injury, workers\u2019 compensation, and legal cases.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:23",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "caring staff",
+        "excellent doctor",
+        "amazing physical therapy",
+        "professional",
+        "patient-focused",
+        "knowledgeable"
+      ],
+      "highlights": [
+        {
+          "text": "The doctor and her team are absolutely amazing! I would give 10 stars if allowed!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They genuinely care and make sure you get back to 100%!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I feel like the number 1 patient when they talk to me",
+          "sentiment": "positive"
+        },
+        {
+          "text": "The best care and help I could have gotten!",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Wisconsin Medical Group has exceptional sentiment with uniformly positive reviews praising the doctor's expertise, outstanding physical therapy, compassionate staff, and genuine patient-centered care approach."
+    }
+  }
+]

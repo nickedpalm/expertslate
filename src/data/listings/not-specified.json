@@ -1,0 +1,312 @@
+[
+  {
+    "slug": "litili-group-inc-not-specified",
+    "name": "LITILI Group, Inc.",
+    "city": "not-specified",
+    "state": "NJ",
+    "address": "",
+    "lat": 0,
+    "lng": 0,
+    "phone": "1775465499",
+    "website": "https://litiligroup.com",
+    "email": "info@litiligroup.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides access to a network of expert witnesses in medicine, business, engineering, real estate, and construction for New Jersey legal teams.",
+    "certifications": [],
+    "services": [
+      "medicine",
+      "business",
+      "engineering",
+      "real estate",
+      "construction"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:52",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "expert witnesses",
+        "reliable",
+        "efficient",
+        "trustworthy",
+        "experienced",
+        "timely delivery"
+      ],
+      "highlights": [
+        {
+          "text": "LITILI has consistently provided highly defensible expert witnesses for many of our cases.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Expert witnesses that are good are hard to find but LITILI has more experienced ones than we've ever seen.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Everytime we are in a bind and need a witness, LITILI pulls through and provides us exactly who we need.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "LITILI's experts always deliver on time and on schedule.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "LITILI Group, Inc. receives overwhelmingly positive sentiment from legal and business professionals who consistently praise their reliable, experienced expert witnesses and dependable service."
+    }
+  },
+  {
+    "slug": "litigation-economic-forensic-consulting-group-llc-not-specified",
+    "name": "Litigation Economic & Forensic Consulting Group LLC",
+    "city": "not-specified",
+    "state": "NJ",
+    "address": "",
+    "lat": 0,
+    "lng": 0,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides economic damages expert witness services in insurance, business damages, accounting, and related areas.",
+    "certifications": [],
+    "services": [
+      "Economic Damages",
+      "Business Damages",
+      "Insurance Damages",
+      "Forensic Accounting"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:52",
+    "sentiment": null
+  },
+  {
+    "slug": "mannes-associates-llc-not-specified",
+    "name": "Mannes & Associates, LLC",
+    "city": "not-specified",
+    "state": "NJ",
+    "address": "",
+    "lat": 0,
+    "lng": 0,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Global expert in security, duty of care liability, premises liability, physical security, and related litigation support.",
+    "certifications": [],
+    "services": [
+      "Security & Safety",
+      "Premises Liability",
+      "Workplace Violence",
+      "Investigations"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:52",
+    "sentiment": null
+  },
+  {
+    "slug": "new-jersey-expert-witness-not-specified",
+    "name": "New Jersey Expert Witness",
+    "city": "not-specified",
+    "state": "NJ",
+    "address": "",
+    "lat": 0,
+    "lng": 0,
+    "phone": "8189491775",
+    "website": "https://newjerseyexpertwitness.com",
+    "email": "AKeoskey@mblawfirm.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Leading expert witness firm with over 20 years of experience in financial and medical services.",
+    "certifications": [],
+    "services": [
+      "Medical Experts",
+      "Financial Experts"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:52",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "flawless testimony",
+        "excellent reports",
+        "invaluable input",
+        "professional",
+        "dedicated",
+        "defense strategy"
+      ],
+      "highlights": [
+        {
+          "text": "Your testimony was absolutely flawless. So glad we retained you!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "The reports for the client are beautiful...Your report will muck the prosecutor's case",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Your input was invaluable",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I really know how you sacrificed and got this done with all the other stuff you got going on",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "New Jersey Expert Witness receives overwhelmingly positive reviews from legal professionals praising flawless testimony, high-quality reports, and invaluable strategic support."
+    }
+  },
+  {
+    "slug": "office-of-britta-m-moss-llc-not-specified",
+    "name": "Office of Britta M. Moss, LLC",
+    "city": "not-specified",
+    "state": "NJ",
+    "address": "",
+    "lat": 0,
+    "lng": 0,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers expert witness services in property & casualty insurance claims, bad faith litigation, with 30+ years experience.",
+    "certifications": [],
+    "services": [
+      "Property & Casualty Claims",
+      "Insurance Bad Faith",
+      "Claims Handling Standards"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:52",
+    "sentiment": null
+  },
+  {
+    "slug": "thg-consultants-not-specified",
+    "name": "THG Consultants",
+    "city": "not-specified",
+    "state": "NJ",
+    "address": "",
+    "lat": 0,
+    "lng": 0,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Premises liability and security consulting firm with experts conducting forensic evaluations of premises across multiple states.",
+    "certifications": [],
+    "services": [
+      "Premises Liability",
+      "Security Audits",
+      "Safety Consulting"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:52",
+    "sentiment": null
+  },
+  {
+    "slug": "vertex-engineering-not-specified",
+    "name": "Vertex Engineering",
+    "city": "not-specified",
+    "state": "NJ",
+    "address": "",
+    "lat": 0,
+    "lng": 0,
+    "phone": "9999999999",
+    "website": "https://vertexeng.com",
+    "email": "dkeene@vertexeng.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers forensic engineering, expert witness services, and construction claims support in New Jersey.",
+    "certifications": [],
+    "services": [
+      "Forensic Engineering",
+      "Expert Witness",
+      "Construction Claims"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:52",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "mentorship",
+        "career growth",
+        "safe work environment",
+        "professional development",
+        "supportive management",
+        "promotion"
+      ],
+      "highlights": [
+        {
+          "text": "thoughtful, caring, and encouraging mentors who have supported me to reach new heights",
+          "sentiment": "positive"
+        },
+        {
+          "text": "my work contributes to creating safe and healthy environments, ensuring workers can return home safely",
+          "sentiment": "positive"
+        },
+        {
+          "text": "strong mentorship from my managers and the opportunity to enroll in Project Management training",
+          "sentiment": "positive"
+        },
+        {
+          "text": "quickly developed the client and project management skills needed to be promoted",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Vertex Engineering receives overwhelmingly positive sentiment with employees praising exceptional mentorship, career advancement opportunities, professional development support, and a safety-focused workplace culture."
+    }
+  }
+]

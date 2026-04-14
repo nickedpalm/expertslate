@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /provider/dashboard/
+Disallow: /api/
+
+Sitemap: https://expertslate.com/sitemap-index.xml

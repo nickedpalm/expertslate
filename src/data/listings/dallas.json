@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "janik-forensics-pc-dallas",
+    "name": "Janik Forensics PC",
+    "city": "Dallas",
+    "state": "TX",
+    "address": "Not provided",
+    "lat": 32.7762719,
+    "lng": -96.7968559,
+    "phone": "Not provided",
+    "website": "Not provided",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Forensic accounting and business damages expert witness services specializing in construction claims, insurance disputes, and business litigation.",
+    "certifications": [],
+    "services": [
+      "Forensic accounting",
+      "Business damages",
+      "Lost profits analysis",
+      "Construction claims",
+      "Business interruption",
+      "Insurance claims",
+      "Product liability",
+      "Trade secret theft",
+      "Antitrust/pricing issues",
+      "Business valuations",
+      "Contract disputes"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:13",
+    "sentiment": null
+  }
+]

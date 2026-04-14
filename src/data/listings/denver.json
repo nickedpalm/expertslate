@@ -1,0 +1,156 @@
+[
+  {
+    "slug": "higgins-associates-denver",
+    "name": "Higgins & Associates",
+    "city": "Denver",
+    "state": "CO",
+    "address": "",
+    "lat": 39.7392364,
+    "lng": -104.984862,
+    "phone": "1770319499",
+    "website": "https://higginsassoc.com/what-we-do/expert-witness/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Forensic engineers and architects providing expert witness testimony that stands up to scrutiny in various matters.",
+    "certifications": [],
+    "services": [
+      "Forensic Engineering",
+      "Architecture",
+      "Expert Testimony"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:37",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "cost-effective",
+        "knowledgeable",
+        "responsive communication",
+        "reliable partnership",
+        "attention to detail"
+      ],
+      "highlights": [
+        {
+          "text": "Their engineering team was easy to work with and communicated well along the way",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Their know how and quick wit to get a team in place was appreciated beyond measure",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Everyone was very knowledgeable and made it easy to reach my goal",
+          "sentiment": "positive"
+        },
+        {
+          "text": "His attention to detail ensured that the matter was resolved correctly",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Higgins & Associates has an exceptionally strong reputation with consistently positive reviews praising their expertise, responsiveness, cost-effectiveness, and professional client relationships."
+    }
+  },
+  {
+    "slug": "office-of-britta-m-moss-llc-denver",
+    "name": "Office of Britta M. Moss, LLC",
+    "city": "Denver",
+    "state": "CO",
+    "address": "",
+    "lat": 39.7392364,
+    "lng": -104.984862,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Specializes in property & casualty claims, casualty insurance, P&C claims, insurance claims, insurance bad faith, first and third party industry standards, common practices, insurance coverage, investigation, insurer defense, personal injury, commercial, personal, auto, homeowner, bodily injury, and property damage.",
+    "certifications": [],
+    "services": [
+      "Insurance Claims",
+      "Bad Faith Litigation",
+      "P&C Claims",
+      "Insurer Defense"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:37",
+    "sentiment": null
+  },
+  {
+    "slug": "thomas-roney-llc-economic-consulting-denver",
+    "name": "Thomas Roney LLC Economic Consulting",
+    "city": "Denver",
+    "state": "CO",
+    "address": "",
+    "lat": 39.7392364,
+    "lng": -104.984862,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers economic consulting and expert witness services including personal injury damages, economic damages, business damages, life-care plan present value assessments, wrongful death, wrongful termination, employment, patents, trademark, copyright, intellectual property, commercial damages, lost profits, business valuation, and forensic accounting.",
+    "certifications": [],
+    "services": [
+      "Economic Damages",
+      "Business Valuation",
+      "Forensic Accounting",
+      "Intellectual Property"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:37",
+    "sentiment": null
+  },
+  {
+    "slug": "wade-ash-llc-denver",
+    "name": "Wade Ash LLC",
+    "city": "Denver",
+    "state": "CO",
+    "address": "",
+    "lat": 39.7392364,
+    "lng": -104.984862,
+    "phone": "(303) 322-8943",
+    "website": "https://www.wadeash.com/practice-areas/expert-witness-services/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides expert witness services; contact for details on specific areas of expertise.",
+    "certifications": [],
+    "services": [
+      "Expert Witness Services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:37",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "the-expert-construction-witness-llc-fruita",
+    "name": "The Expert Construction Witness, LLC",
+    "city": "fruita",
+    "state": "CO",
+    "address": "",
+    "lat": 39.1588697,
+    "lng": -108.728988,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides expert witness services in construction defects, residential standards of care, building codes, workmanship, plumbing, commercial, roofing & stucco, plan reviews, project documents & costs, electrical, water intrusion, facilities management, site evaluations, framing, litigation support, concrete, site inspections, product evaluations, mechanical, and insurance.",
+    "certifications": [],
+    "services": [
+      "Construction Defects",
+      "Building Codes",
+      "Litigation Support",
+      "Insurance"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:37",
+    "sentiment": null
+  }
+]

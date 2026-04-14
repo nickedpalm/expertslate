@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "accumed-greenwood-village",
+    "name": "AccuMed",
+    "city": "greenwood-village",
+    "state": "CO",
+    "address": "6400 S. Fiddlers Green Circle #1320, Greenwood Village, CO 80111",
+    "lat": 39.5991173,
+    "lng": -104.8899189,
+    "phone": "(844) 307-4487",
+    "website": "https://access.accumedintel.com/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Specializes in expert witness testimony across a wide range of situations and multiple technical disciplines.",
+    "certifications": [],
+    "services": [
+      "Expert Witness Testimony",
+      "Technical Disciplines"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:37",
+    "sentiment": null
+  }
+]

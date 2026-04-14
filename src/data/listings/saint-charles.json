@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "safety-litigation-services-llc-saint-charles",
+    "name": "Safety Litigation Services LLC",
+    "city": "saint-charles",
+    "state": "IL",
+    "address": "",
+    "lat": 41.9484385,
+    "lng": -88.321444,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Safety liability expertise in construction safety, industrial safety, OSHA regulations, accident investigation, cranes, electrical, fall protection.",
+    "certifications": [],
+    "services": [
+      "Construction Safety",
+      "OSHA Regulations",
+      "Accident Investigation",
+      "Fall Protection"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:25",
+    "sentiment": null
+  }
+]

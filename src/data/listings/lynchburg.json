@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "quinn-law-centers-lynchburg",
+    "name": "Quinn Law Centers",
+    "city": "lynchburg",
+    "state": "VA",
+    "address": "",
+    "lat": 37.4137536,
+    "lng": -79.1422464,
+    "phone": "6666666667",
+    "website": "https://www.quinnlawcenters.com",
+    "email": "colleen@quinnlawcenters.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides expert witness services in adoption law, including standards of care, costs, time frames for adoptions, and replacement costs for donor eggs, sperm, or surrogates. Colleen M. Quinn qualified as an expert in Virginia state courts.[5]",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:45:11",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.92,
+      "keywords": [
+        "makes a difference",
+        "family law",
+        "compassionate",
+        "rebuilding lives",
+        "trauma support",
+        "serious injury"
+      ],
+      "highlights": [
+        {
+          "text": "really make a difference in the individual lives of others by either building families or re-building lives",
+          "sentiment": "positive"
+        },
+        {
+          "text": "after a traumatic event or serious injury",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Quinn Law Centers demonstrates strong positive sentiment with a mission-driven approach focused on compassionately serving clients through family law and personal injury cases."
+    }
+  }
+]

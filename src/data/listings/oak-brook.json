@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "the-law-offices-of-joseph-j-bogdan-inc-oak-brook",
+    "name": "The Law Offices of Joseph J. Bogdan, Inc.",
+    "city": "oak-brook",
+    "state": "IL",
+    "address": "1550 Spring Rd. Suite 225, Oak Brook, IL 60523",
+    "lat": 41.8328085,
+    "lng": -87.9289504,
+    "phone": "630-310-1267",
+    "website": "https://www.jjblawoffice.com/expert-witness",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Expert witness services in healthcare cases including medical malpractice, drug prescriptions, professional licensing, controlled substances.",
+    "certifications": [],
+    "services": [
+      "Medical Malpractice",
+      "Professional Licensing",
+      "Healthcare Law"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:44:25",
+    "sentiment": null
+  }
+]

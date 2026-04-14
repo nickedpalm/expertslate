@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "reisch-consulting-group-inc-incline-village",
+    "name": "Reisch Consulting Group, Inc.",
+    "city": "incline-village",
+    "state": "NV",
+    "address": "",
+    "lat": 39.2548035,
+    "lng": -119.9537984,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Real estate management expert for commercial and residential properties, focusing on premises liability, property management, maintenance, security, and fiduciary duties.",
+    "certifications": [],
+    "services": [
+      "real estate management",
+      "premises liability",
+      "property inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-14 00:46:44",
+    "sentiment": null
+  }
+]
