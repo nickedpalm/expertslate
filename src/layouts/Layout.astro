@@ -21,15 +21,24 @@ import type { MetaData as MetaDataType } from '~/types';
 
 export interface Props {
   metadata?: MetaDataType;
+  /** Set to "dark" on pages whose above-the-fold hero is a dark gradient,
+   * so the transparent sticky header swaps to the white logo variant. */
+  hero?: "dark" | "light";
 }
 
-const { metadata = {} } = Astro.props;
+const { metadata = {}, hero = "light" } = Astro.props;
 const { language, textDirection } = I18N;
 ---
 
 <!doctype html>
 <html lang={language} dir={textDirection} class="2xl:text-[20px]">
   <head>
+    <script is:inline>
+      /* Progressive-enhancement flag: components can key scroll-triggered
+         animations off html.js so that, without JS, everything stays
+         visible (screenshot tools, SEO crawlers, old browsers). */
+      document.documentElement.classList.add('js');
+    </script>
     <link rel="preload" as="font" type="font/woff2" href={interLatinUrl} crossorigin />
     <CommonMeta />
     <Favicons />
@@ -43,7 +52,7 @@ const { language, textDirection } = I18N;
     <ClientRouter fallback="swap" />
   </head>
 
-  <body class="antialiased text-default bg-page tracking-tight">
+  <body class="antialiased text-default bg-page tracking-tight" data-hero={hero}>
     <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-white focus:px-4 focus:py-2 focus:rounded-lg focus:shadow-lg focus:text-primary-600 focus:font-semibold">Skip to content</a>
     <main id="main-content">
       <slot />

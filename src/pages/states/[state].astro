@@ -5,9 +5,10 @@ import PageHero from '~/components/directory/PageHero.astro';
 import FAQAccordion from '~/components/directory/FAQAccordion.astro';
 import config from '~/config';
 import citiesData from '~/data/cities.json';
+import stateImages from '~/data/state_images.json';
 import { getListingCountByCity, getAllListings, getListingsForCity } from '~/lib/listings';
 import type { Listing } from '~/lib/listings';
-import { titleCase, articleFor } from '~/utils/utils';
+import { titleCase, articleFor, smartLower} from '~/utils/utils';
 
 export function getStaticPaths() {
   const stateMap = new Map<string, { stateSlug: string; stateName: string; state: string }>();
@@ -32,6 +33,13 @@ export function getStaticPaths() {
 const { stateName, stateAbbr, isAll } = Astro.props;
 const cityCounts = getListingCountByCity();
 const allListings = getAllListings();
+
+// State hero image from shared Unsplash cache (fetched once, reused
+// across every vertical). Falls back to no image if not yet cached.
+const stateSlug = Astro.params.state;
+const stateHeroImage = !isAll
+  ? (stateImages as { states: Record<string, { url: string }> }).states?.[stateSlug]?.url
+  : undefined;
 
 const filteredCities = isAll ? citiesData : citiesData.filter(c => c.state === stateAbbr);
 const citiesWithCounts = filteredCities
@@ -64,7 +72,10 @@ const stateListings: Listing[] = isAll ? [] : allListings.filter(l => l.state ==
 const ratedListings = stateListings.filter(l => l.rating > 0);
 const avgRating = ratedListings.length > 0 ? (ratedListings.reduce((s, l) => s + l.rating, 0) / ratedListings.length).toFixed(1) : null;
 const totalReviews = stateListings.reduce((s, l) => s + (l.review_count || 0), 0);
-const certifiedCount = stateListings.filter(l => l.certifications?.some(c => c.toUpperCase().includes('RPR'))).length;
+const credentialKeyForState = (config.primaryCredential || '').toUpperCase();
+const certifiedCount = credentialKeyForState
+  ? stateListings.filter(l => l.certifications?.some(c => c.toUpperCase().includes(credentialKeyForState))).length
+  : 0;
 const certPct = stateListings.length > 0 ? Math.round(certifiedCount / stateListings.length * 100) : 0;
 
 // Top rated providers in state (top 5 by rating then review count)
@@ -117,8 +128,8 @@ const nearbyStates = !isAll ? (() => {
 const currentYear = new Date().getFullYear();
 const title = isAll ? `Browse ${allListings.length}+ ${config.name} by State (${currentYear})` : `${totalProviders} ${config.name} in ${stateName} (${currentYear})`;
 const description = isAll
-  ? `Browse ${allListings.length.toLocaleString()}+ curated ${config.name.toLowerCase()} across ${stateGroups.length} states. Compare ${config.primaryCredential}-certified providers, read reviews, and request free quotes.`
-  : `Find ${totalProviders} curated ${config.name.toLowerCase()} across ${citiesWithProviders} cities in ${stateName}.${certifiedCount > 0 ? ` ${certifiedCount} ${config.primaryCredential}-certified.` : ''}${avgRating ? ` Average rating: ${avgRating} stars.` : ''} Compare credentials and request free quotes.`;
+  ? `Browse ${allListings.length.toLocaleString()}+ curated ${smartLower(config.name)} across ${stateGroups.length} states. Compare ${config.primaryCredential}-certified providers, read reviews, and request free quotes.`
+  : `Find ${totalProviders} curated ${smartLower(config.name)} across ${citiesWithProviders} cities in ${stateName}.${certifiedCount > 0 ? ` ${certifiedCount} ${config.primaryCredential}-certified.` : ''}${avgRating ? ` Average rating: ${avgRating} stars.` : ''} Compare credentials and request free quotes.`;
 const stateParam = Astro.params.state;
 const ogImage = !isAll ? `/og/state/${stateParam}.png` : undefined;
 const metadata = {
@@ -133,23 +144,23 @@ const faqSchema = !isAll ? {
   mainEntity: [
     {
       '@type': 'Question',
-      name: `How much does a ${config.primaryKeyword || config.name.toLowerCase()} cost in ${stateName}?`,
-      acceptedAnswer: { '@type': 'Answer', text: `Court reporter rates in ${stateName} typically range from ${config.jobValue || '$250-$1,500+'}, depending on duration, complexity, and turnaround time. Expedited transcripts and realtime feeds add to the cost. Rates may vary between metro areas like ${citiesWithCounts[0]?.city || 'major cities'} and smaller markets. Request quotes from multiple providers on ${config.brandName} to compare pricing.` },
+      name: `How much does ${articleFor(config.primaryKeyword || config.name)} ${smartLower(config.primaryKeyword || config.name)} cost in ${stateName}?`,
+      acceptedAnswer: { '@type': 'Answer', text: `${titleCase(config.primaryKeyword || config.name)} rates in ${stateName} typically range from ${config.jobValue || '$250-$1,500+'}, depending on duration, complexity, and turnaround time. Expedited work and specialized equipment can add to the cost. Rates may vary between metro areas like ${citiesWithCounts[0]?.city || 'major cities'} and smaller markets. Request quotes from multiple providers on ${config.brandName} to compare pricing.` },
     },
     {
       '@type': 'Question',
-      name: `What certifications should I look for when hiring a ${config.primaryKeyword || config.name.toLowerCase()} in ${stateName}?`,
+      name: `What certifications should I look for when hiring a ${config.primaryKeyword || smartLower(config.name)} in ${stateName}?`,
       acceptedAnswer: { '@type': 'Answer', text: `The most important credential is ${config.primaryCredential} (Registered Professional Reporter) from the National ${config.name} Association (NCRA). ${config.primaryCredential}-certified reporters have passed rigorous testing on stenographic accuracy, realtime reporting, and transcript quality.${certifiedCount > 0 ? ` Currently, ${certifiedCount} of ${totalProviders} providers in ${stateName} hold ${config.primaryCredential} (${certPct}%).` : ''} ${config.brandName} displays certification status on every listing.` },
     },
     {
       '@type': 'Question',
-      name: `How many ${config.name.toLowerCase()} are in ${stateName}?`,
-      acceptedAnswer: { '@type': 'Answer', text: `${config.brandName} currently lists ${totalProviders} court reporting providers across ${citiesWithProviders} cities in ${stateName}.${avgRating ? ` The average provider rating is ${avgRating} stars based on ${totalReviews} total reviews.` : ''} Browse by city to find providers near your courthouse, or use the multi-quote feature to contact up to 5 providers at once.` },
+      name: `How many ${smartLower(config.name)} are in ${stateName}?`,
+      acceptedAnswer: { '@type': 'Answer', text: `${config.brandName} currently lists ${totalProviders} ${smartLower(config.name)} across ${citiesWithProviders} cities in ${stateName}.${avgRating ? ` The average provider rating is ${avgRating} stars based on ${totalReviews} total reviews.` : ''} Browse by city to find providers near you, or use the multi-quote feature to contact up to 5 providers at once.` },
     },
     {
       '@type': 'Question',
-      name: `How do I request quotes from ${config.name.toLowerCase()} in ${stateName}?`,
-      acceptedAnswer: { '@type': 'Answer', text: `On ${config.brandName}, click into any city in ${stateName}, select up to 5 providers using the "Add to Quote" button, then submit your proceeding details including date, location, and case type. Your request goes directly to each provider — no middlemen, no spam. Most providers respond within 24 hours. The service is completely free for attorneys.` },
+      name: `How do I request quotes from ${smartLower(config.name)} in ${stateName}?`,
+      acceptedAnswer: { '@type': 'Answer', text: `On ${config.brandName}, click into any city in ${stateName}, select up to 5 providers using the "Add to Quote" button, then submit your project details including date, location, and case type. Your request goes directly to each provider — no middlemen, no spam. Most providers respond within 24 hours. The service is completely free for attorneys.` },
     },
   ],
 } : null;
@@ -171,14 +182,15 @@ const stateSchema = !isAll ? {
   })),
 } : null;
 ---
-<PageLayout metadata={metadata}>
+<PageLayout metadata={metadata} hero="dark">
   <Fragment slot="announcement"><span></span></Fragment>
 
   <PageHero
     title={title}
+    bgImage={stateHeroImage}
     subtitle={isAll
-      ? `${allListings.length.toLocaleString()} curated providers across ${citiesWithProviders} cities in ${stateGroups.length} states. Find certified ${config.name.toLowerCase()} near your next proceeding.`
-      : `Browse ${totalProviders} curated court reporting providers across ${totalCities} ${totalCities === 1 ? 'city' : 'cities'} in ${stateName}. Compare credentials, read reviews, and request quotes.`
+      ? `${allListings.length.toLocaleString()} curated providers across ${citiesWithProviders} cities in ${stateGroups.length} states. Find certified ${smartLower(config.name)} near your next project.`
+      : `Browse ${totalProviders} curated ${smartLower(config.name)} across ${totalCities} ${totalCities === 1 ? 'city' : 'cities'} in ${stateName}. Compare credentials, read reviews, and request quotes.`
     }
     breadcrumbs={isAll
       ? [{ label: 'All States' }]
@@ -237,7 +249,7 @@ const stateSchema = !isAll ? {
           <div class="bg-gradient-to-br from-primary-50 to-primary-100 border border-primary-200 rounded-2xl p-7 mb-12 flex items-center justify-between flex-wrap gap-4">
             <div>
               <h3 class="text-lg font-bold text-primary-800 mb-1">Are you {articleFor(config.primaryKeyword || config.name)} {titleCase(config.primaryKeyword || config.name)}?</h3>
-              <p class="text-sm text-primary-500">Get listed in your city. Attorneys are actively searching for providers like you.</p>
+              <p class="text-sm text-primary-500">Get listed in your city. {titleCase(config.buyerPersona || 'Buyers')} are actively searching for providers like you.</p>
             </div>
             <a href="/advertise/" class="btn-action-primary">List Your Business &rarr;</a>
           </div>
@@ -272,7 +284,7 @@ const stateSchema = !isAll ? {
         <div class="hero-gradient rounded-[20px] p-12 text-center mb-12 relative overflow-hidden">
           <div class="st-hero-orb"></div>
           <h2 class="text-2xl font-extrabold text-white mb-2 relative">Are you {articleFor(config.primaryKeyword || config.name)} {titleCase(config.primaryKeyword || config.name)} in the US?</h2>
-          <p class="text-[15px] text-primary-200 mb-6 relative">Get sponsored placement at the top of your city's results. Attorneys are actively searching.</p>
+          <p class="text-[15px] text-primary-200 mb-6 relative">Get sponsored placement at the top of your city's results. {titleCase(config.buyerPersona || 'Buyers')} are actively searching.</p>
           <a href="/advertise/" class="btn-action-primary relative">List Your Business &rarr;</a>
           <div class="text-xs text-white/40 mt-3 relative">Free to claim &middot; Sponsored from $79/mo &middot; No contracts</div>
         </div>
@@ -415,7 +427,7 @@ const stateSchema = !isAll ? {
           <div class="text-center">
             <div class="w-12 h-12 bg-primary-50 rounded-xl flex items-center justify-center text-[22px] mx-auto mb-3">&#x1F50D;</div>
             <h3 class="text-sm font-bold mb-1">Pick Your City</h3>
-            <p class="text-[13px] text-gray-500 leading-snug">Select a city above to see all listed {config.name.toLowerCase()} in that area with credentials and reviews.</p>
+            <p class="text-[13px] text-gray-500 leading-snug">Select a city above to see all listed {smartLower(config.name)} in that area with credentials and reviews.</p>
           </div>
           <div class="text-center">
             <div class="w-12 h-12 bg-primary-50 rounded-xl flex items-center justify-center text-[22px] mx-auto mb-3">&#x2696;&#xFE0F;</div>
@@ -425,7 +437,7 @@ const stateSchema = !isAll ? {
           <div class="text-center">
             <div class="w-12 h-12 bg-primary-50 rounded-xl flex items-center justify-center text-[22px] mx-auto mb-3">&#x1F4E9;</div>
             <h3 class="text-sm font-bold mb-1">Request Quotes</h3>
-            <p class="text-[13px] text-gray-500 leading-snug">Submit your case details to multiple providers at once. Free, no obligation, no middlemen.</p>
+            <p class="text-[13px] text-gray-500 leading-snug">Submit your project details to multiple providers at once. Free, no obligation, no middlemen.</p>
           </div>
         </div>
       </div>
@@ -433,28 +445,28 @@ const stateSchema = !isAll ? {
       {/* FAQ — accordion */}
       <FAQAccordion faqs={[
         {
-          question: `How much does a ${config.primaryKeyword || config.name.toLowerCase()} cost in ${stateName}?`,
-          answer: `Court reporter rates in ${stateName} typically range from ${config.jobValue || '$250-$1,500+'} depending on duration, complexity, and turnaround time. Expedited transcripts and realtime feeds add to the cost. Rates vary between metro areas and smaller markets — request quotes from multiple providers on ${config.brandName} to compare.`,
+          question: `How much does ${articleFor(config.primaryKeyword || config.name)} ${smartLower(config.primaryKeyword || config.name)} cost in ${stateName}?`,
+          answer: `${titleCase(config.primaryKeyword || config.name)} rates in ${stateName} typically range from ${config.jobValue || '$250-$1,500+'} depending on duration, complexity, and turnaround time. Expedited work and specialized equipment can add to the cost. Rates vary between metro areas and smaller markets — request quotes from multiple providers on ${config.brandName} to compare.`,
         },
         {
           question: 'What certifications should I look for?',
-          answer: `${config.primaryCredential} (Registered Professional Reporter) from the National ${config.name} Association is the gold standard for court reporting.${certifiedCount > 0 ? ` Currently ${certifiedCount} of ${totalProviders} providers in ${stateName} hold this certification (${certPct}%).` : ''} ${config.brandName} displays certification status on every listing so you can verify credentials before requesting a quote.`,
+          answer: `${config.primaryCredential} is the credential that separates qualified ${smartLower(config.name)} from the rest.${certifiedCount > 0 ? ` Currently ${certifiedCount} of ${totalProviders} providers in ${stateName} hold this certification (${certPct}%).` : ''} ${config.brandName} displays certification status on every listing so you can verify credentials before requesting a quote.`,
         },
         {
           question: `How many providers are in ${stateName}?`,
-          answer: `${config.brandName} currently lists ${totalProviders} court reporting providers across ${totalCities} ${totalCities === 1 ? 'city' : 'cities'} in ${stateName}.${avgRating ? ` The average provider rating is ${avgRating} stars across ${totalReviews} reviews.` : ''} Browse by city to find providers near your courthouse.`,
+          answer: `${config.brandName} currently lists ${totalProviders} ${smartLower(config.name)} across ${totalCities} ${totalCities === 1 ? 'city' : 'cities'} in ${stateName}.${avgRating ? ` The average provider rating is ${avgRating} stars across ${totalReviews} reviews.` : ''} Browse by city to find providers near you.`,
         },
         {
           question: 'How do I request quotes from multiple providers?',
-          answer: `Click into any city in ${stateName}, select up to 5 providers using the "Add to Quote" button, then submit your proceeding details. Your request goes directly to each selected provider — no middlemen, no spam. Most providers respond within 24 hours.`,
+          answer: `Click into any city in ${stateName}, select up to 5 providers using the "Add to Quote" button, then submit your project details. Your request goes directly to each selected provider — no middlemen, no spam. Most providers respond within 24 hours.`,
         },
       ]} />
 
       {/* Provider CTA */}
       <div class="hero-gradient rounded-[20px] py-11 px-10 text-center text-white mb-10 relative overflow-hidden">
         <div class="st-hero-orb"></div>
-        <h2 class="text-2xl font-extrabold mb-2 relative">Are you a ${config.primaryKeyword || config.name.toLowerCase()} in {stateName}?</h2>
-        <p class="text-[15px] text-primary-200 mb-6 relative">Get sponsored placement at the top of your city's results. Attorneys are actively searching.</p>
+        <h2 class="text-2xl font-extrabold mb-2 relative">Are you {articleFor(config.primaryKeyword || config.name)} {config.primaryKeyword || config.name} in {stateName}?</h2>
+        <p class="text-[15px] text-primary-200 mb-6 relative">Get sponsored placement at the top of your city's results. {titleCase(config.buyerPersona || 'Buyers')} are actively searching.</p>
         <a href="/advertise/" class="btn-action-primary relative">List Your Business &rarr;</a>
         <div class="text-xs text-white/40 mt-3 relative">Free to claim &middot; Sponsored from $79/mo &middot; No contracts</div>
       </div>

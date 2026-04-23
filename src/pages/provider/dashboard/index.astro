@@ -133,7 +133,7 @@ import config from '~/config';
         // Render recent quotes
         var container = document.getElementById('recent-quotes');
         if (leads.length === 0) {
-          container.innerHTML = '<div style="padding:40px;text-align:center;color:#9ca3af"><p style="font-size:36px;margin-bottom:12px">&#x1f4e9;</p><p style="font-size:14px">No quote requests yet.</p><p style="font-size:13px;margin-top:4px">When attorneys request a quote, it will appear here.</p></div>';
+          container.innerHTML = '<div style="padding:40px;text-align:center;color:#9ca3af"><p style="font-size:36px;margin-bottom:12px">&#x1f4e9;</p><p style="font-size:14px">No quote requests yet.</p><p style="font-size:13px;margin-top:4px">When buyers request a quote, it will appear here.</p></div>';
         } else {
           container.innerHTML = leads.slice(0, 5).map(function(lead) {
             var initials = (lead.attorney_name || 'A').split(' ').map(function(w){return w[0]}).join('').substring(0,2).toUpperCase();

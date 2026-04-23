@@ -3,7 +3,7 @@ import PageLayout from '~/layouts/PageLayout.astro';
 import PageHero from '~/components/directory/PageHero.astro';
 import config from '~/config';
 import { getCollection } from 'astro:content';
-import { titleCase, articleFor } from '~/utils/utils';
+import { titleCase, articleFor, smartLower} from '~/utils/utils';
 
 const allPosts = (await getCollection('blog'))
   .filter(p => !p.data.draft)
@@ -55,7 +55,7 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
   name: `${config.primaryKeyword || config.name} Guides & Resources`,
-  description: `Expert guides on hiring ${config.name.toLowerCase()} — ${config.primaryCredential}, cost breakdowns, and tips for ${config.buyerPersona}.`,
+  description: `Expert guides on hiring ${smartLower(config.name)} — ${config.primaryCredential}, cost breakdowns, and tips for ${config.buyerPersona}.`,
   url: `${config.siteUrl}/blog`,
   publisher: {
     '@type': 'Organization',
@@ -89,15 +89,15 @@ const jsonLd = {
 
 const metadata = {
   title: `${config.primaryKeyword || config.name} Guides & Hiring Tips (${new Date().getFullYear()})`,
-  description: `Expert guides on hiring ${config.name.toLowerCase()} — ${config.primaryCredential}, cost breakdowns, and tips for ${config.buyerPersona}.`,
+  description: `Expert guides on hiring ${smartLower(config.name)} — ${config.primaryCredential}, cost breakdowns, and tips for ${config.buyerPersona}.`,
 };
 ---
-<PageLayout metadata={metadata}>
+<PageLayout metadata={metadata} hero="dark">
   <Fragment slot="announcement"><span></span></Fragment>
 
   <PageHero
     title={`${config.primaryKeyword || config.name} Guides & Resources`}
-    subtitle={`Expert guides on hiring ${config.name.toLowerCase()} — costs, ${config.primaryCredential}, city guides, and industry analysis for ${config.buyerPersona}.`}
+    subtitle={`Expert guides on hiring ${smartLower(config.name)} — costs, ${config.primaryCredential}, city guides, and industry analysis for ${config.buyerPersona}.`}
     breadcrumbs={[{ label: 'Blog' }]}
     meta={[`${allPosts.length} articles`, `Updated ${new Date().getFullYear()}`]}
   />
@@ -124,7 +124,7 @@ const metadata = {
                 Read the complete guide <span class="ml-1 transition-transform group-hover:translate-x-1">&rarr;</span>
               </span>
             </div>
-            <div class="hidden md:flex md:col-span-2 bg-gradient-to-br from-[#1e3a5f] to-[#2a4a6b] items-center justify-center p-10">
+            <div class="hidden md:flex md:col-span-2 bg-gradient-to-br from-primary-800 to-primary-700 items-center justify-center p-10">
               <div class="text-center text-white">
                 <div class="text-5xl mb-3 opacity-80">&#9654;</div>
                 <div class="text-sm font-medium text-blue-200">Everything you need to know</div>
@@ -153,7 +153,7 @@ const metadata = {
             class:list={[
               'tab-btn flex-shrink-0 px-4 py-2 rounded-full text-sm font-medium transition-all border whitespace-nowrap',
               key === 'all'
-                ? 'bg-[#1e3a5f] text-white border-[#1e3a5f]'
+                ? 'bg-primary-800 text-white border-primary-800'
                 : 'bg-white text-gray-600 border-gray-200 hover:border-blue-300 hover:text-blue-600',
             ]}
           >
@@ -215,7 +215,7 @@ const metadata = {
       <div class="hero-gradient rounded-2xl p-8 sm:p-12 text-center text-white">
         <h2 class="text-2xl sm:text-3xl font-bold mb-3">Monthly Cost & Compliance Updates</h2>
         <p class="text-blue-100 mb-8 max-w-lg mx-auto">
-          Pricing data, certification changes, and hiring tips for litigation teams.
+          Pricing data, certification changes, and hiring tips for {config.buyerPersona || 'buyers'}.
           No spam — just useful content, once a month.
         </p>
         <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" id="newsletter-form">
@@ -231,7 +231,7 @@ const metadata = {
           />
           <button
             type="submit"
-            class="px-6 py-3 bg-white text-[#1e3a5f] font-semibold rounded-lg hover:bg-blue-50 transition-colors whitespace-nowrap disabled:opacity-60 disabled:cursor-not-allowed"
+            class="px-6 py-3 bg-white text-primary-800 font-semibold rounded-lg hover:bg-blue-50 transition-colors whitespace-nowrap disabled:opacity-60 disabled:cursor-not-allowed"
           >
             Subscribe
           </button>
@@ -248,7 +248,7 @@ const metadata = {
           Claim your free listing on {config.brandName} and start receiving quote requests from attorneys in your area.
         </p>
         <a href="/provider/login/"
-           class="inline-flex items-center px-6 py-3 bg-[#1e3a5f] text-white font-semibold rounded-lg hover:bg-[#2a4a6b] transition-colors">
+           class="inline-flex items-center px-6 py-3 bg-primary-800 text-white font-semibold rounded-lg hover:bg-primary-700 transition-colors">
           Claim Your Listing &rarr;
         </a>
       </div>
@@ -290,9 +290,9 @@ const metadata = {
 
       tabs.forEach((t) => {
         const isActive = t.dataset.category === cat;
-        t.classList.toggle('bg-[#1e3a5f]', isActive);
+        t.classList.toggle('bg-primary-800', isActive);
         t.classList.toggle('text-white', isActive);
-        t.classList.toggle('border-[#1e3a5f]', isActive);
+        t.classList.toggle('border-primary-800', isActive);
         t.classList.toggle('bg-white', !isActive);
         t.classList.toggle('text-gray-600', !isActive);
         t.classList.toggle('border-gray-200', !isActive);

@@ -1,5 +1,6 @@
 ---
 import DashboardLayout from '~/layouts/DashboardLayout.astro';
+import { smartLower } from '~/utils/utils';
 import config from '~/config';
 ---
 <DashboardLayout title={`Edit Profile — ${config.brandName}`} activePage="profile">
@@ -70,7 +71,7 @@ import config from '~/config';
         <div class="dash-card-body">
           <div id="services-list" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px"></div>
           <div style="display:flex;gap:8px">
-            <input type="text" id="new-service" class="dash-input" placeholder={`Add a service offered by ${config.name.toLowerCase()}`} style="flex:1" />
+            <input type="text" id="new-service" class="dash-input" placeholder={`Add a service offered by ${smartLower(config.name)}`} style="flex:1" />
             <button id="add-service" class="dash-btn dash-btn-outline">Add</button>
           </div>
         </div>

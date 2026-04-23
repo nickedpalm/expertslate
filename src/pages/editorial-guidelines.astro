@@ -1,5 +1,6 @@
 ---
 import PageLayout from '~/layouts/PageLayout.astro';
+import { smartLower } from '~/utils/utils';
 import Breadcrumbs from '~/components/directory/Breadcrumbs.astro';
 import config from '~/config';
 
@@ -98,7 +99,7 @@ const metadata = { title, description };
 
       <h2>Terminology</h2>
       <p>
-        {config.brandName} uses the term "{config.primaryKeyword || config.name.toLowerCase()}" to refer to professionals who provide {config.servicePhrase}. References to credentials such as {config.primaryCredential} reflect the official designation as recognized in this industry.
+        {config.brandName} uses the term "{config.primaryKeyword || smartLower(config.name)}" to refer to professionals who provide {config.servicePhrase}. References to credentials such as {config.primaryCredential} reflect the official designation as recognized in this industry.
       </p>
 
       <div class="not-prose bg-gray-50 border border-gray-200 rounded-xl p-5 mt-6">

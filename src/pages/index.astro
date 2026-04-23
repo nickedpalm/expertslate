@@ -8,7 +8,7 @@ import citiesData from '~/data/cities.json';
 import guidesData from '~/data/guides.json';
 import { getCollection } from 'astro:content';
 import { getListingCountByCity, getListingCountByState, getAllListings } from '~/lib/listings';
-import { titleCase, articleFor } from '~/utils/utils';
+import { titleCase, articleFor, smartLower} from '~/utils/utils';
 
 const pkTitle = titleCase(config.primaryKeyword || config.name);
 const pkArticleCap = articleFor(config.primaryKeyword || config.name, true);
@@ -108,7 +108,7 @@ const metadata = {
   description: config.description,
 };
 ---
-<PageLayout metadata={metadata}>
+<PageLayout metadata={metadata} hero="dark">
   <Fragment slot="announcement"><span></span></Fragment>
 
   <!-- Hero Section -->
@@ -127,7 +127,7 @@ const metadata = {
           <span class="bg-gradient-to-r from-amber-300 to-amber-500 bg-clip-text text-transparent">{config.primaryKeyword || config.name}</span> — Fast
         </h1>
         <p class="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto mb-10 leading-relaxed">
-          {config.tagline || `The most comprehensive directory of ${config.name}.`} Researched credentials, real reviews, and direct quote requests.
+          {(config.tagline || `The most comprehensive directory of ${config.name}`).replace(/[.!?]*$/, '')}. Researched credentials, real reviews, and direct quote requests.
         </p>
 
         <!-- Search -->
@@ -195,7 +195,7 @@ const metadata = {
           </div>
           <div class="text-xs font-bold text-primary-600 uppercase tracking-widest mb-2">Step 1</div>
           <h3 class="text-lg font-bold text-slate-900 mb-2">Search Your City</h3>
-          <p class="text-sm text-slate-500 leading-relaxed">Enter your city or zip to see available {config.name.toLowerCase()} near you.</p>
+          <p class="text-sm text-slate-500 leading-relaxed">Enter your city or zip to see available {smartLower(config.name)} near you.</p>
         </div>
         <div class="text-center animate-on-scroll">
           <div class="w-16 h-16 rounded-2xl bg-emerald-100 flex items-center justify-center mx-auto mb-5">
@@ -222,7 +222,7 @@ const metadata = {
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-14 animate-on-scroll">
         <p class="text-sm font-semibold uppercase tracking-widest text-primary-600 mb-2">Why {config.brandName}</p>
-        <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">Built for Litigation Attorneys</h2>
+        <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">Built for {titleCase(config.buyerPersona || 'buyers')}</h2>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
         <div class="bg-white rounded-xl p-6 border-l-4 border-primary-500 shadow-sm animate-on-scroll">
@@ -264,7 +264,7 @@ const metadata = {
               <svg class="w-5 h-5 text-violet-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
             </div>
             <div>
-              <h3 class="font-bold text-slate-900 mb-1">Real Reviews from Real Attorneys</h3>
+              <h3 class="font-bold text-slate-900 mb-1">Real Reviews from Real {titleCase(config.buyerPersona || 'buyers')}</h3>
               <p class="text-sm text-slate-500 leading-relaxed">We aggregate real reviews and run sentiment analysis so you can see what other litigators actually think — not just a star rating.</p>
             </div>
           </div>
@@ -318,7 +318,7 @@ const metadata = {
       <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-14 animate-on-scroll">
           <p class="text-sm font-semibold uppercase tracking-widest text-amber-600 mb-2">Top-Rated Providers</p>
-          <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">Trusted by Attorneys Nationwide</h2>
+          <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">Trusted by {titleCase(config.buyerPersona || 'buyers')} Nationwide</h2>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
           {spotlightProviders.map((provider) => {
@@ -365,7 +365,7 @@ const metadata = {
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-14 animate-on-scroll">
         <p class="text-sm font-semibold uppercase tracking-widest text-amber-400 mb-2">By the Numbers</p>
-        <h2 class="text-3xl sm:text-4xl font-bold">Trusted by Legal Professionals Nationwide</h2>
+        <h2 class="text-3xl sm:text-4xl font-bold">Trusted by {titleCase(config.buyerPersona || 'buyers')} Nationwide</h2>
         <p class="text-white/60 text-sm mt-3 max-w-xl mx-auto">Real data from our curated provider network — updated with every listing.</p>
       </div>
       <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
@@ -434,7 +434,7 @@ const metadata = {
         <p class="text-sm font-semibold uppercase tracking-widest text-primary-600 mb-2">Nationwide Coverage</p>
         <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">Browse by State</h2>
         <p class="text-slate-500 text-sm mt-2 max-w-xl mx-auto">
-          Find curated {config.name.toLowerCase()} in <strong class="text-slate-700">{totalCities}+ cities</strong> across <strong class="text-slate-700">{totalStates} states</strong>.
+          Find curated {smartLower(config.name)} in <strong class="text-slate-700">{totalCities}+ cities</strong> across <strong class="text-slate-700">{totalStates} states</strong>.
         </p>
       </div>
       <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8">
@@ -754,14 +754,36 @@ const metadata = {
     from { opacity: 0; transform: translateY(8px); }
     to { opacity: 1; transform: translateY(0); }
   }
+  /* Progressive enhancement: default to visible so content is readable
+     without JS (SEO crawlers, degraded connections, Playwright snapshots).
+     When JS loads, `html.js` gets set; only then do we hide-until-scrolled.
+     Also auto-reveal via CSS timer as a safety net (1.2s) in case the
+     IntersectionObserver never fires (Safari bugs, JS errors, etc.). */
   .animate-on-scroll {
+    opacity: 1;
+    transform: none;
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  }
+  html.js .animate-on-scroll:not(.is-visible) {
     opacity: 0;
     transform: translateY(20px);
-    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    animation: scroll-reveal-fallback 0s 1.2s forwards;
   }
   .animate-on-scroll.is-visible {
     opacity: 1;
     transform: translateY(0);
+    animation: none;
+  }
+  @keyframes scroll-reveal-fallback {
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .animate-on-scroll,
+    html.js .animate-on-scroll:not(.is-visible) {
+      opacity: 1 !important;
+      transform: none !important;
+      animation: none !important;
+    }
   }
   .line-clamp-2 {
     display: -webkit-box;

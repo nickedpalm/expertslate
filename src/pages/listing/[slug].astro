@@ -1,5 +1,6 @@
 ---
 import PageLayout from '~/layouts/PageLayout.astro';
+import { smartLower } from '~/utils/utils';
 import Breadcrumbs from '~/components/directory/Breadcrumbs.astro';
 import ListingDetail from '~/components/directory/ListingDetail.astro';
 import ContactForm from '~/components/directory/ContactForm.astro';
@@ -35,14 +36,14 @@ const maxNameLen = 60 - suffix.length;
 const truncatedName = listing.name.length > maxNameLen ? listing.name.slice(0, maxNameLen - 1).trim() + '…' : listing.name;
 const title = `${truncatedName}${suffix}`;
 const description = listing.description
-  ? `${listing.name} — ${config.primaryKeyword || config.name.toLowerCase()} in ${cityName}, ${listing.state}. ${listing.description.slice(0, 120)}${listing.description.length > 120 ? '...' : ''}`
-  : `${listing.name} is a ${config.primaryKeyword || config.name.toLowerCase()} in ${cityName}, ${listing.state}.${listing.certifications?.length ? ` Certifications: ${listing.certifications.join(', ')}.` : ''}${listing.rating ? ` Rated ${listing.rating}/5.` : ''} Request a free quote on ${config.brandName}.`;
+  ? `${listing.name} — ${config.primaryKeyword || smartLower(config.name)} in ${cityName}, ${listing.state}. ${listing.description.slice(0, 120)}${listing.description.length > 120 ? '...' : ''}`
+  : `${listing.name} is a ${config.primaryKeyword || smartLower(config.name)} in ${cityName}, ${listing.state}.${listing.certifications?.length ? ` Certifications: ${listing.certifications.join(', ')}.` : ''}${listing.rating ? ` Rated ${listing.rating}/5.` : ''} Request a free quote on ${config.brandName}.`;
 
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'LocalBusiness',
   name: listing.name,
-  description: listing.description || `${listing.name} is a ${config.primaryKeyword || config.name.toLowerCase()} serving ${cityName}, ${listing.state}.${listing.services?.length ? ' Services: ' + listing.services.join(', ') + '.' : ''}`,
+  description: listing.description || `${listing.name} is a ${config.primaryKeyword || smartLower(config.name)} serving ${cityName}, ${listing.state}.${listing.services?.length ? ' Services: ' + listing.services.join(', ') + '.' : ''}`,
   address: {
     '@type': 'PostalAddress',
     streetAddress: listing.address,

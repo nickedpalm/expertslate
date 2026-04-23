@@ -51,13 +51,47 @@ export const toUiAmount = (amount: number) => {
   return value;
 };
 
-// Title-case a phrase (e.g. "expert witness" → "Expert Witness").
+// Title-case a phrase, preserving existing all-caps acronyms.
+//   "expert witness"      → "Expert Witness"
+//   "NDT inspection firm" → "NDT Inspection Firm" (not "Ndt Inspection Firm")
 export const titleCase = (str = ''): string =>
-  str.split(' ').map((w) => (w ? w[0].toUpperCase() + w.slice(1) : '')).join(' ');
+  str.split(' ').map((w) => {
+    if (!w) return '';
+    if (w === w.toUpperCase() && w.length > 1) return w; // keep acronym
+    return w[0].toUpperCase() + w.slice(1);
+  }).join(' ');
 
-// Grammatical article: "a" or "an" based on first letter of the word.
+// Lowercase a phrase but preserve acronyms (ALL-CAPS words ≥2 chars).
+// Used for mid-sentence usage where proper-noun phrases need casing tweaks:
+//   "NDT Inspection Firms".smartLower() → "NDT inspection firms"
+//   "Expert Witnesses"     .smartLower() → "expert witnesses"
+export const smartLower = (str = ''): string =>
+  str.split(' ').map((w) => {
+    if (!w) return '';
+    if (w === w.toUpperCase() && w.length > 1) return w;
+    return w.toLowerCase();
+  }).join(' ');
+
+// Grammatical article: "a" vs "an" based on the *sound* of the first letter.
+// For all-caps first words (acronyms like NDT, MRI, FBI), English uses the
+// pronunciation of the letter name — letters that start with vowel sounds
+// get "an": A, E, F, H, I, L, M, N, O, R, S, X.
+//
+//   articleFor("expert witness")      → "an"
+//   articleFor("NDT inspection firm") → "an"   (N = "en-")
+//   articleFor("court reporter")      → "a"
+//   articleFor("SCADA consultant")    → "a"    (S = "ess-", vowel sound)
+//                                               ... actually S IS vowel sound → "an SCADA"
+const VOWEL_SOUND_LETTERS = new Set(['A', 'E', 'F', 'H', 'I', 'L', 'M', 'N', 'O', 'R', 'S', 'X']);
 export const articleFor = (word = '', cap = false): string => {
-  const first = (word.trim()[0] || '').toLowerCase();
-  const an = 'aeiou'.includes(first);
-  return cap ? (an ? 'An' : 'A') : an ? 'an' : 'a';
+  const w = word.trim();
+  if (!w) return cap ? 'A' : 'a';
+  const firstWord = w.split(' ')[0];
+  let needsAn: boolean;
+  if (firstWord === firstWord.toUpperCase() && firstWord.length > 1) {
+    needsAn = VOWEL_SOUND_LETTERS.has(firstWord[0]);
+  } else {
+    needsAn = 'aeiou'.includes(firstWord[0].toLowerCase());
+  }
+  return cap ? (needsAn ? 'An' : 'A') : (needsAn ? 'an' : 'a');
 };

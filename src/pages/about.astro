@@ -4,7 +4,7 @@ import LightHero from '~/components/directory/LightHero.astro';
 import config from '~/config';
 import { getAllListings, getListingCountByCity } from '~/lib/listings';
 import citiesData from '~/data/cities.json';
-import { titleCase, articleFor } from '~/utils/utils';
+import { titleCase, articleFor, smartLower} from '~/utils/utils';
 
 const allListings = getAllListings();
 const cityCounts = getListingCountByCity();
@@ -12,7 +12,7 @@ const totalCities = Object.keys(cityCounts).length;
 const totalStates = new Set(citiesData.map(c => c.state)).size;
 
 const title = `About ${config.brandName}`;
-const description = `${config.brandName} helps ${config.buyerPersona} find curated ${config.name.toLowerCase()} in ${totalCities}+ cities. Researched providers, real credentials, no cold calls.`;
+const description = `${config.brandName} helps ${config.buyerPersona} find curated ${smartLower(config.name)} in ${totalCities}+ cities. Researched providers, real credentials, no cold calls.`;
 
 const schema = {
   '@context': 'https://schema.org',
@@ -53,18 +53,18 @@ const metadata = { title, description };
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
         <div class="bg-red-50 border border-red-100 rounded-xl p-5 text-center">
           <div class="text-3xl mb-2">&#9888;&#65039;</div>
-          <p class="font-semibold text-red-800 mb-1">Unusable footage</p>
-          <p class="text-sm text-red-700">Bad audio, poor framing, or missing timestamps mean the video can't be used at trial.</p>
+          <p class="font-semibold text-red-800 mb-1">Substandard work</p>
+          <p class="text-sm text-red-700">Missed details, incomplete deliverables, or unqualified staff. You won't know until it's too late.</p>
         </div>
         <div class="bg-red-50 border border-red-100 rounded-xl p-5 text-center">
           <div class="text-3xl mb-2">&#128176;</div>
           <p class="font-semibold text-red-800 mb-1">Wasted budget</p>
-          <p class="text-sm text-red-700">A botched session means rebooking the witness, the reporter, and the room. Easily $2,000+.</p>
+          <p class="text-sm text-red-700">Rework, remobilization, and re-scheduling. Typical lost cost: {config.jobValue || '$2,000+'}.</p>
         </div>
         <div class="bg-red-50 border border-red-100 rounded-xl p-5 text-center">
           <div class="text-3xl mb-2">&#9878;&#65039;</div>
-          <p class="font-semibold text-red-800 mb-1">Case risk</p>
-          <p class="text-sm text-red-700">Opposing counsel challenges the video. The judge excludes it. Your client loses leverage.</p>
+          <p class="font-semibold text-red-800 mb-1">Downstream risk</p>
+          <p class="text-sm text-red-700">Failed audits, delayed projects, or compliance exposure. One bad hire can cost you the whole engagement.</p>
         </div>
       </div>
     </div>
@@ -76,7 +76,7 @@ const metadata = { title, description };
       <p class="text-primary-600 text-sm font-semibold uppercase tracking-widest mb-3 text-center">The solution</p>
       <h2 class="text-2xl sm:text-3xl font-bold text-default mb-4 text-center">{config.brandName} takes the guesswork out of hiring.</h2>
       <p class="text-lg text-muted text-center max-w-2xl mx-auto mb-10">
-        We built the only directory designed specifically for {config.buyerPersona} who need {config.name.toLowerCase()}. No generic contractor listings. No pay-to-play rankings. Just carefully researched providers you can actually trust.
+        We built the only directory designed specifically for {config.buyerPersona} who need {smartLower(config.name)}. No generic contractor listings. No pay-to-play rankings. Just carefully researched providers you can actually trust.
       </p>
 
       <div class="space-y-6">
@@ -104,7 +104,7 @@ const metadata = { title, description };
           </div>
           <div>
             <h3 class="font-semibold text-default text-lg">Direct quote requests</h3>
-            <p class="text-muted text-sm mt-1">Submit your case details from any listing page — date, location, case type. The provider gets your request immediately. No middlemen, no phone tag.</p>
+            <p class="text-muted text-sm mt-1">Submit your project details from any listing page — date, location, scope of work. The provider gets your request immediately. No middlemen, no phone tag.</p>
           </div>
         </div>
         <div class="flex gap-4 items-start">
@@ -112,7 +112,7 @@ const metadata = { title, description };
             <svg class="w-5 h-5 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
           </div>
           <div>
-            <h3 class="font-semibold text-default text-lg">Free for attorneys — always</h3>
+            <h3 class="font-semibold text-default text-lg">Free for {smartLower(config.buyerPersona || 'buyers')} — always</h3>
             <p class="text-muted text-sm mt-1">No account, no subscription, no hidden fees. Search the full directory, compare providers, and request quotes at zero cost.</p>
           </div>
         </div>
@@ -128,7 +128,7 @@ const metadata = { title, description };
         <div>
           <div class="w-12 h-12 rounded-full bg-primary-600 text-white text-xl font-bold flex items-center justify-center mx-auto mb-4">1</div>
           <h3 class="font-semibold text-default mb-2">Search your city</h3>
-          <p class="text-sm text-muted">Enter a city name or zip code. We'll show you every listed {config.primaryKeyword || config.name.toLowerCase()} in range.</p>
+          <p class="text-sm text-muted">Enter a city name or zip code. We'll show you every listed {config.primaryKeyword || smartLower(config.name)} in range.</p>
         </div>
         <div>
           <div class="w-12 h-12 rounded-full bg-primary-600 text-white text-xl font-bold flex items-center justify-center mx-auto mb-4">2</div>
@@ -138,7 +138,7 @@ const metadata = { title, description };
         <div>
           <div class="w-12 h-12 rounded-full bg-primary-600 text-white text-xl font-bold flex items-center justify-center mx-auto mb-4">3</div>
           <h3 class="font-semibold text-default mb-2">Request quotes</h3>
-          <p class="text-sm text-muted">Submit your case details — date, location, services needed. Providers respond directly to your inbox.</p>
+          <p class="text-sm text-muted">Submit your project details — date, location, services needed. Providers respond directly to your inbox.</p>
         </div>
       </div>
       <a href="/search/" class="btn-primary inline-block mt-10 no-underline text-lg px-8 py-3">Find {articleFor(config.primaryKeyword || config.name)} {titleCase(config.primaryKeyword || config.name)} &rarr;</a>

@@ -4,6 +4,7 @@ import FAQAccordion from '~/components/directory/FAQAccordion.astro';
 import LightHero from '~/components/directory/LightHero.astro';
 import config from '~/config';
 import citiesData from '~/data/cities.json';
+import { titleCase, articleFor, smartLower} from '~/utils/utils';
 
 const totalCities = citiesData.length;
 
@@ -16,14 +17,14 @@ const fmt = (n: number) => n.toLocaleString('en-US');
 
 const metadata = {
   title: 'Advertise',
-  description: `Get a featured listing in the #1 ${config.primaryKeyword} directory. Attorneys in ${totalCities}+ cities searching — put your business at the top. Plans from $${featuredMo}/mo.`,
+  description: `Get a featured listing in the #1 ${config.primaryKeyword} directory. ${(config.buyerPersona || 'Buyers').replace(/^./, (c) => c.toUpperCase())} in ${totalCities}+ cities searching — put your business at the top. Plans from $${featuredMo}/mo.`,
 };
 ---
 <PageLayout metadata={metadata}>
   <Fragment slot="announcement"><span></span></Fragment>
 
   <LightHero
-    title={`${config.buyerPersona.charAt(0).toUpperCase() + config.buyerPersona.slice(1)} in your city are searching for a ${config.primaryKeyword || config.name} <em>right now.</em>`}
+    title={`${titleCase(config.buyerPersona || 'buyers')} in your city are searching for ${articleFor(config.primaryKeyword || config.name)} ${config.primaryKeyword || config.name} <em>right now.</em>`}
     subtitle={`Without a Sponsored listing, they find your competitor first. ${config.brandName} puts you at the top of results in your city — with quote requests routed directly to your inbox.`}
     notice="Limited availability: We cap Sponsored listings at 2–3 per city to protect the value of each placement."
     stats={[
@@ -168,7 +169,7 @@ const metadata = {
       },
       {
         question: 'Who sees my listing?',
-        answer: `Primarily ${config.buyerPersona} searching for ${config.name.toLowerCase()} in their city. Traffic is high-intent — people don't search ${config.primaryKeyword} by city unless they're about to hire one.`,
+        answer: `Primarily ${config.buyerPersona} searching for ${smartLower(config.name)} in their city. Traffic is high-intent — people don't search ${config.primaryKeyword} by city unless they're about to hire one.`,
       },
       {
         question: `Do I need to be ${config.primaryCredential} certified?`,

@@ -3,7 +3,7 @@ import PageLayout from '~/layouts/PageLayout.astro';
 import PageHero from '~/components/directory/PageHero.astro';
 import config from '~/config';
 import guides from '~/data/guides.json';
-import { titleCase, articleFor } from '~/utils/utils';
+import { titleCase, articleFor, smartLower } from '~/utils/utils';
 
 const categoryColors: Record<string, { bg: string; text: string }> = {
   Pricing: { bg: 'bg-emerald-50', text: 'text-emerald-700' },
@@ -11,17 +11,18 @@ const categoryColors: Record<string, { bg: string; text: string }> = {
   Hiring: { bg: 'bg-rose-50', text: 'text-rose-700' },
 };
 
+const buyerTitle = titleCase(config.buyerPersona || 'Buyers');
 const metadata = {
-  title: `Free Guides for Litigation Attorneys | ${config.brandName}`,
-  description: `Download free guides on ${config.primaryKeyword} pricing, hiring tips, and industry best practices. Built for ${config.industry} professionals.`,
+  title: `Free Guides for ${buyerTitle}`,  // titleTemplate appends " | <brand>"
+  description: `Download free guides on ${config.primaryKeyword} pricing, hiring tips, and industry best practices. Built for ${config.buyerPersona || 'professionals'}.`,
 };
 ---
-<PageLayout metadata={metadata}>
+<PageLayout metadata={metadata} hero="dark">
   <Fragment slot="announcement"><span></span></Fragment>
 
   <PageHero
-    title="Free Guides for Litigation Attorneys"
-    subtitle={`Practical, data-driven guides on hiring ${config.primaryKeyword}s, managing costs, and ensuring quality. Download instantly — no strings attached.`}
+    title={`Free Guides for ${buyerTitle}`}
+    subtitle={`Practical, data-driven guides on hiring ${smartLower(config.primaryKeyword || config.name)}s, managing costs, and ensuring quality. Download instantly — no strings attached.`}
     breadcrumbs={[{ label: 'Free Guides' }]}
     meta={[`${guides.length} guides`, `Updated ${new Date().getFullYear()}`]}
   />
@@ -58,7 +59,7 @@ const metadata = {
 
     <!-- Trust Section -->
     <div class="mb-16 text-center">
-      <p class="text-sm text-gray-500 mb-4">Trusted by litigation teams nationwide</p>
+      <p class="text-sm text-gray-500 mb-4">Trusted by {smartLower(config.buyerPersona || 'buyers')} nationwide</p>
       <div class="flex justify-center gap-8 flex-wrap text-gray-400 text-sm">
         <div class="flex items-center gap-2">
           <span class="text-2xl">&#128220;</span>
@@ -80,10 +81,10 @@ const metadata = {
       <div class="bg-amber-50 border border-amber-200 rounded-2xl p-8 sm:p-10 text-center">
         <h2 class="text-xl sm:text-2xl font-bold text-gray-900 mb-3">Are You {articleFor(config.primaryKeyword || config.name, true)} {titleCase(config.primaryKeyword || config.name)}?</h2>
         <p class="text-gray-600 mb-6 max-w-lg mx-auto">
-          Claim your free listing on {config.brandName} and start receiving quote requests from attorneys in your area.
+          Claim your free listing on {config.brandName} and start receiving quote requests from {smartLower(config.buyerPersona || 'buyers')} in your area.
         </p>
         <a href="/provider/login/"
-           class="inline-flex items-center px-6 py-3 bg-[#1e3a5f] text-white font-semibold rounded-lg hover:bg-[#2a4a6b] transition-colors">
+           class="inline-flex items-center px-6 py-3 bg-primary-800 text-white font-semibold rounded-lg hover:bg-primary-700 transition-colors">
           Claim Your Listing &rarr;
         </a>
       </div>

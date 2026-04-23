@@ -4,7 +4,7 @@ import PageHero from '~/components/directory/PageHero.astro';
 import config from '~/config';
 import citiesData from '~/data/cities.json';
 import { getListingCountByCity, getAllListings } from '~/lib/listings';
-import { titleCase, articleFor } from '~/utils/utils';
+import { titleCase, articleFor, smartLower} from '~/utils/utils';
 
 const cityCounts = getListingCountByCity();
 const allListings = getAllListings();
@@ -47,16 +47,16 @@ const totalStates = stateGroups.length;
 const citiesWithProviders = citiesData.filter(c => (cityCounts[c.slug] || 0) > 0).length;
 const currentYear = new Date().getFullYear();
 
-const title = `All {config.primaryKeyword || config.name} Locations`;
-const description = `Browse ${totalProviders.toLocaleString()}+ curated {config.name.toLowerCase()} across ${citiesWithProviders} cities in ${totalStates} states. Find providers near your next proceeding.`;
+const title = `All ${titleCase(config.primaryKeyword || config.name)} Locations`;
+const description = `Browse ${totalProviders.toLocaleString()}+ curated ${smartLower(config.name)} across ${citiesWithProviders} cities in ${totalStates} states. Find providers near your next project.`;
 const metadata = { title, description };
 ---
-<PageLayout metadata={metadata}>
+<PageLayout metadata={metadata} hero="dark">
   <Fragment slot="announcement"><span></span></Fragment>
 
   <PageHero
-    title="All {config.primaryKeyword || config.name} Locations"
-    subtitle={`Browse ${totalProviders.toLocaleString()} curated providers across ${citiesWithProviders} cities in ${totalStates} states. Find certified ${config.name.toLowerCase()} near your next proceeding.`}
+    title={`All ${titleCase(config.primaryKeyword || config.name)} Locations`}
+    subtitle={`Browse ${totalProviders.toLocaleString()} curated providers across ${citiesWithProviders} cities in ${totalStates} states. Find certified ${smartLower(config.name)} near your next project.`}
     breadcrumbs={[{ label: 'Locations' }]}
     stats={[
       { value: totalProviders, label: 'providers' },
@@ -112,7 +112,7 @@ const metadata = { title, description };
   <div class="loc-bottom-cta-wrap">
     <div class="loc-bottom-cta">
       <h2>Are you {articleFor(config.primaryKeyword || config.name)} {titleCase(config.primaryKeyword || config.name)}?</h2>
-      <p>Get listed in your city. Attorneys are actively searching for providers like you.</p>
+      <p>Get listed in your city. {titleCase(config.buyerPersona || 'Buyers')} are actively searching for providers like you.</p>
       <a href="/advertise/" class="loc-bottom-cta-btn">List Your Business &rarr;</a>
       <div class="loc-bottom-cta-sub">Free to claim &middot; Sponsored from $79/mo &middot; No contracts</div>
     </div>

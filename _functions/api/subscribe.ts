@@ -48,7 +48,7 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   const turnstileToken = payload.turnstile_token || '';
   const ip = request.headers.get('CF-Connecting-IP') || '';
   if (env.TURNSTILE_SECRET_KEY) {
-    const valid = await verifyTurnstile(turnstileToken, env.TURNSTILE_SECRET_KEY, ip);
+    const valid = await verifyTurnstile(turnstileToken, env.TURNSTILE_SECRET_KEY, ip, request, env);
     if (!valid) {
       return jsonResp({ error: 'Bot verification failed. Please try again.' }, 403);
     }
@@ -150,6 +150,12 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
           body: JSON.stringify({
             subscriber_email: email,
             template_id: site.guideTemplateId,
+            // Per-vertical FROM resolved in _auth.ts getSiteConfig, so all
+            // outbound flows (magic-link, leads, removal, guide) use the
+            // same "BrandName <addr@vertical.tld>" format. Listmonk's
+            // global default (newsletter@firestick.io) would otherwise
+            // ship this mail under the wrong brand + break SPF.
+            from_email: site.fromEmail,
             data: {
               name: name || 'there',
               guide_title: guideTitle,

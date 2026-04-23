@@ -24,13 +24,20 @@ interface Props {
   meta?: string[];
   /** 'default' for standard pages, 'compact' for city pages */
   size?: 'default' | 'compact';
+  /** Optional Unsplash hero photo. Composites under a dark overlay so the
+   * gradient and text contrast stay intact. Used by city + state pages. */
+  bgImage?: string;
 }
 
-const { title, subtitle, breadcrumbs = [], stats = [], meta = [], size = 'default' } = Astro.props;
+const { title, subtitle, breadcrumbs = [], stats = [], meta = [], size = 'default', bgImage } = Astro.props;
 const isCompact = size === 'compact';
 ---
 
-<div class="hero-gradient text-white relative overflow-hidden">
+<div
+  class:list={['hero-gradient text-white relative overflow-hidden', bgImage && 'hero-with-bg']}
+  style={bgImage ? `--hero-bg: url('${bgImage}')` : undefined}
+>
+  {bgImage && <div class="hero-bg-img" aria-hidden="true"></div>}
   <div class="hero-orb" aria-hidden="true"></div>
   <div class:list={[
     'max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10',
@@ -100,5 +107,21 @@ const isCompact = size === 'compact';
     position: absolute; top: -80px; right: -30px;
     width: 400px; height: 400px; border-radius: 50%;
     background: rgba(59,130,246,0.1); pointer-events: none;
+  }
+
+  /* Unsplash hero photo with darkening overlay so text stays readable
+     and the brand gradient still shows through. */
+  .hero-with-bg .hero-bg-img {
+    position: absolute; inset: 0;
+    background-image: var(--hero-bg);
+    background-size: cover; background-position: center;
+    opacity: 0.28;
+    pointer-events: none;
+  }
+  .hero-with-bg::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(15,39,68,0.25) 0%, rgba(15,39,68,0.55) 100%);
+    pointer-events: none;
   }
 </style>

@@ -1,5 +1,6 @@
 ---
 import PageLayout from '~/layouts/PageLayout.astro';
+import { titleCase, smartLower, articleFor } from '~/utils/utils';
 import FAQAccordion from '~/components/directory/FAQAccordion.astro';
 import LightHero from '~/components/directory/LightHero.astro';
 import config from '~/config';
@@ -25,8 +26,8 @@ const metadata = {
   <Fragment slot="announcement"><span></span></Fragment>
 
   <LightHero
-    title={`${config.buyerPersona.charAt(0).toUpperCase() + config.buyerPersona.slice(1)} in your city are searching for a ${config.primaryKeyword || config.name} <em>right now.</em>`}
-    subtitle={`Without a Sponsored listing, they find your competitor first. With one, the call comes to you. ${config.brandName} is the only directory built specifically for ${config.name.toLowerCase()}. No clutter. No competing categories. Just ${config.buyerPersona} who need exactly what you offer.`}
+    title={`${titleCase(config.buyerPersona || 'buyers')} in your city are searching for ${articleFor(config.primaryKeyword || config.name)} ${config.primaryKeyword || config.name} <em>right now.</em>`}
+    subtitle={`Without a Sponsored listing, they find your competitor first. With one, the call comes to you. ${config.brandName} is the only directory built specifically for ${smartLower(config.name)}. No clutter. No competing categories. Just ${config.buyerPersona} who need exactly what you offer.`}
     notice="Limited availability: We cap Sponsored listings at 2–3 per city to protect the value of each placement. If your city is full, you'll be added to the waitlist."
     stats={[
       { value: `${totalCities}+`, label: 'cities covered' },
@@ -99,7 +100,7 @@ const metadata = {
       <div class="card p-6 flex flex-col border-2 border-primary relative">
         <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full">Most Popular</div>
         <h3 class="text-xl font-bold text-default">Featured Listing</h3>
-        <p class="text-sm text-muted mt-1">Attorneys in your city see <strong>you first</strong>. Leads route directly to your inbox.</p>
+        <p class="text-sm text-muted mt-1">{titleCase(config.buyerPersona || 'Buyers')} in your city see <strong>you first</strong>. Leads route directly to your inbox.</p>
         <div class="mt-4 mb-6">
           <div class="price-monthly"><span class="text-4xl font-extrabold text-default">{fmt(featuredMo)}</span><span class="text-muted">/month</span></div>
           <div class="price-annual hidden"><span class="text-4xl font-extrabold text-default">{fmt(featuredYr)}</span><span class="text-muted">/year</span><span class="text-sm text-green-600 ml-1">(save {fmt(featuredSavings)})</span></div>
@@ -186,7 +187,7 @@ const metadata = {
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <h2 class="text-3xl font-bold text-default">One job pays for a full year.</h2>
       <p class="mt-4 text-lg text-muted max-w-2xl mx-auto">
-        The average court reporting session pays {config.jobValue}. A Featured listing costs ${fmt(featuredMo)}/month — or ${fmt(featuredYr)}/year (save ${fmt(featuredSavings)}). One booked job from {config.brandName} and you're profitable for the rest of the year.
+        The average {smartLower(config.primaryKeyword || config.name)} engagement pays {config.jobValue}. A Featured listing costs ${fmt(featuredMo)}/month — or ${fmt(featuredYr)}/year (save ${fmt(featuredSavings)}). One booked job from {config.brandName} and you're profitable for the rest of the year.
       </p>
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-8 max-w-2xl mx-auto">
         <div>

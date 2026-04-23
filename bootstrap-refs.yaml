@@ -1,4 +1,4 @@
-generated_at: '2026-04-14T18:45:46+00:00'
+generated_at: '2026-04-16T00:26:48+00:00'
 refs:
   cf.d1_db:
     extra:
@@ -62,11 +62,24 @@ refs:
     id: /home/nick/tools/directory-factory/verticals/expertslate/src/content
     kind: content.generate
     name: expertslate
+  content.images:
+    extra:
+      articles: '28'
+      cities: '60'
+    id: /home/nick/tools/directory-factory/verticals/expertslate/images.json
+    kind: content.images
+    name: expertslate
   content.interlink:
     extra:
       stamp_mtime: '1776180629.298604'
     id: /home/nick/tools/directory-factory/verticals/expertslate/.interlink-stamp
     kind: content.interlink
+    name: expertslate
+  content.lead_magnets:
+    extra:
+      count: 3
+    id: /home/nick/tools/directory-factory/verticals/expertslate/src/data/guides.json
+    kind: content.lead_magnets
     name: expertslate
   content.scrape:
     extra:
@@ -88,17 +101,27 @@ refs:
         \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\
         \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\
         \u2500\u2500\u2500\nUploading... (916/916)\n\u2728 Success! Uploaded 0 files\
-        \ (916 already uploaded) (0.33 sec)\n\n\u2728 Uploading _headers\n\u2728 Uploading\
+        \ (916 already uploaded) (0.40 sec)\n\n\u2728 Uploading _headers\n\u2728 Uploading\
         \ _redirects\n\u2728 Compiled Worker successfully\n\u2728 Uploading Worker\
         \ bundle\n\u2728 Uploading _routes.json\n\U0001F30E Deploying...\n\n"
     id: https://expertslate.com
     kind: deploy
     name: expertslate
+  doctor.final:
+    extra: {}
+    id: pass
+    kind: doctor.final
+    name: expertslate
   ga4.property:
     extra:
-      skipped: true
-    id: skipped
+      measurement_id: G-SKEYXK2MHD
+    id: G-SKEYXK2MHD
     kind: ga4.property
+    name: expertslate
+  git.commit_push:
+    extra: {}
+    id: git@github.com:nickedpalm/expertslate.git
+    kind: git.commit_push
     name: expertslate
   github.repo:
     extra: {}
@@ -107,6 +130,7 @@ refs:
     name: nickedpalm/expertslate
   gsc.verify:
     extra:
+      api_verified: true
       content: google-site-verification=N_pLndprA_IFna0ixIyDUF-7fqmuUgJ1C0Mn4nmGdrE
     id: 36185e32a27d2ad7972746d5048c480a
     kind: gsc.verify
@@ -124,10 +148,10 @@ refs:
     name: ExpertSlate Newsletter
   listmonk.templates:
     extra:
+      guide_delivery: '19'
       lead_notify: '13'
       magic_link: '12'
-      provider_welcome: '14'
-    id: 12,13,14
+    id: 12,13,19
     kind: listmonk.templates
     name: expertslate
   local.colors:
@@ -136,11 +160,25 @@ refs:
     id: /home/nick/tools/directory-factory/verticals/expertslate/colors.json
     kind: local.colors
     name: expertslate
+  local.logos:
+    extra:
+      copied: 11
+      total: 11
+    id: /home/nick/tools/directory-factory/verticals/expertslate/public
+    kind: local.logos
+    name: expertslate
   local.scaffold:
     extra:
       domain: expertslate.com
     id: /home/nick/tools/directory-factory/verticals/expertslate/vertical.json
     kind: local.scaffold
+    name: expertslate
+  local.template_sync:
+    extra:
+      count: '20'
+      synced: src/components,src/pages,src/layouts,src/utils,src/lib,src/scripts,src/types,src/assets/styles,src/assets/fonts,_functions,migrations,src/config.ts,src/env.d.ts,src/types.d.ts,src/navigation.ts,astro.config.ts,tailwind.config.js,tsconfig.json,public/_headers,public/_redirects
+    id: /home/nick/tools/directory-factory/verticals/expertslate
+    kind: local.template_sync
     name: expertslate
   ses.domain_verify:
     extra:
@@ -157,8 +195,8 @@ refs:
     name: expertslate
   stripe.webhook:
     extra:
-      secret: ''
-      url: https://expertslate.com/api/stripe/webhook
-    id: we_1TMBvfCIgRyRDQ2PUqMZ3Xun
+      secret: whsec_AbhFSCTqOOzHMbKh6hAvTjkI5VxmqLIF
+      url: https://expertslate.com/api/stripe-webhook
+    id: we_1TMCTrCIgRyRDQ2Pp2rd0hES
     kind: stripe.webhook
     name: expertslate

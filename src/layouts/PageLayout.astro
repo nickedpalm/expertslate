@@ -10,12 +10,14 @@ import type { MetaData } from '~/types';
 
 export interface Props {
   metadata?: MetaData;
+  /** "dark" if above-the-fold hero is a dark gradient; drives logo swap. */
+  hero?: "dark" | "light";
 }
 
-const { metadata } = Astro.props;
+const { metadata, hero = "light" } = Astro.props;
 ---
 
-<Layout metadata={metadata}>
+<Layout metadata={metadata} hero={hero}>
   <slot name="announcement">
     <Announcement />
   </slot>

@@ -88,7 +88,7 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   const turnstileToken = (body as any).turnstile_token || '';
   const ip = request.headers.get('CF-Connecting-IP') || '';
   if (env.TURNSTILE_SECRET_KEY) {
-    const valid = await verifyTurnstile(turnstileToken, env.TURNSTILE_SECRET_KEY, ip);
+    const valid = await verifyTurnstile(turnstileToken, env.TURNSTILE_SECRET_KEY, ip, request, env);
     if (!valid) {
       return jsonResponse({ error: 'Bot verification failed. Please try again.' }, 403, origin);
     }

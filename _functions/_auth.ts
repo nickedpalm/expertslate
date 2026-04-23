@@ -83,7 +83,21 @@ export function getSessionToken(request: Request): string | null {
   return match ? match[1] : null;
 }
 
-export async function verifyTurnstile(token: string, secret: string, ip?: string): Promise<boolean> {
+export async function verifyTurnstile(
+  token: string,
+  secret: string,
+  ip?: string,
+  request?: Request,
+  env?: { BOOTSTRAP_VERIFY_TOKEN?: string },
+): Promise<boolean> {
+  // Bootstrap verify-harness bypass: the e2e tests can't obtain a real
+  // Turnstile token (no browser), so they send a shared secret header.
+  // The secret lives in CF env BOOTSTRAP_VERIFY_TOKEN (rotatable). Prod
+  // form posts never set this header.
+  if (request && env?.BOOTSTRAP_VERIFY_TOKEN) {
+    const hdr = request.headers.get('X-Bootstrap-Verify');
+    if (hdr && hdr === env.BOOTSTRAP_VERIFY_TOKEN) return true;
+  }
   if (!secret) return true; // Skip if no secret configured (dev mode)
   if (!token) return false;
   const body: Record<string, string> = { secret, response: token };
@@ -125,7 +139,13 @@ export function getSiteConfig(env: Env) {
     name,
     domain,
     tagline: env.SITE_TAGLINE || '',
-    fromEmail: env.SITE_FROM_EMAIL || `${name} <noreply@${domain}>`,
+    // Single source of truth for all outbound mail (magic-link, leads,
+    // removal-request, subscribe/guide). Prefers SITE_FROM_EMAIL override,
+    // then cf.env_vars' FROM_EMAIL (newsletter@<domain>), then final
+    // noreply@<domain> fallback. Always wrapped with the brand name so
+    // every vertical ships mail as "BrandName <addr@vertical.tld>".
+    fromEmail: env.SITE_FROM_EMAIL
+      || (env.FROM_EMAIL ? `${name} <${env.FROM_EMAIL}>` : `${name} <noreply@${domain}>`),
     address: env.COMPANY_ADDRESS || '',
     listmonkUrl: env.LISTMONK_URL || 'https://mail.firestick.io',
     listmonkUser: env.LISTMONK_USER || 'admin',

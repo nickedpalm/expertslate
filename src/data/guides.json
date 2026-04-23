@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "slug": "expert-witness-rate-guide-2026",
+    "title": "Expert Witness Rate Guide 2026",
+    "subtitle": "Compare board-certified expert rates across all 50 states",
+    "description": "Benchmark expert witness fees by specialty, certification status, and jurisdiction. Make informed retention decisions and set competitive rates based on current market data.",
+    "bullets": [
+      "Hourly rates for board-certified vs. non-certified experts by field",
+      "State-by-state pricing variations and deposition testimony premiums",
+      "Fee structures: depositions, trial testimony, report writing, consulting",
+      "2026 rate trends from 500+ active expert witness profiles"
+    ],
+    "pdfUrl": "/guides/pdf/expert-witness-rate-guide-2026.pdf",
+    "category": "Pricing"
+  },
+  {
+    "slug": "expert-witness-retention-checklist",
+    "title": "Expert Witness Retention Checklist",
+    "subtitle": "Vet credentials, availability, and case fit before engagement",
+    "description": "Ensure your expert witness meets Daubert standards and courtroom demands. This checklist covers board certification verification, conflict screening, rate negotiation, and deposition readiness\u2014everything attorneys need before retaining.",
+    "bullets": [
+      "Verify board certification and state licensure status instantly",
+      "Screen for conflicts, prior testimony bias, and availability",
+      "Negotiate expert witness rates ($300\u2013$500+ hourly range)",
+      "Confirm Daubert compliance and deposition preparation readiness"
+    ],
+    "pdfUrl": "/guides/pdf/expert-witness-retention-checklist.pdf",
+    "category": "How-To"
+  },
+  {
+    "slug": "expert-witness-vetting-guide",
+    "title": "Expert Witness Vetting Guide",
+    "subtitle": "Red flags to catch before your case depends on them",
+    "description": "Learn how board certification, deposition history, and prior testimony patterns separate credible experts from liability risks. Protect your case strategy.",
+    "bullets": [
+      "Verify board certification status across multiple state medical boards",
+      "Spot experts with conflicting prior testimony or inconsistent opinions",
+      "Assess fee structures and potential bias from repeat retainers",
+      "Check disciplinary records and challenged credentials before depositions"
+    ],
+    "pdfUrl": "/guides/pdf/expert-witness-vetting-guide.pdf",
+    "category": "Vetting"
+  }
+]

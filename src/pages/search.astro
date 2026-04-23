@@ -1,5 +1,6 @@
 ---
 import PageLayout from '~/layouts/PageLayout.astro';
+import { smartLower, articleFor } from '~/utils/utils';
 import PageHero from '~/components/directory/PageHero.astro';
 import config from '~/config';
 import citiesData from '~/data/cities.json';
@@ -12,8 +13,8 @@ const totalProviders = allListings.length;
 const totalCities = Object.keys(cityCounts).length;
 
 const metadata = {
-  title: `Find a ${config.primaryKeyword || config.name}`,
-  description: `Search ${config.name} — ${totalProviders.toLocaleString()}+ curated ${config.name.toLowerCase()} across ${totalCities} cities. Filter by city, credentials, and services.`,
+  title: `Find ${articleFor(config.primaryKeyword || config.name)} ${config.primaryKeyword || config.name}`,
+  description: `Search ${config.name} — ${totalProviders.toLocaleString()}+ curated ${smartLower(config.name)} across ${totalCities} cities. Filter by city, credentials, and services.`,
 };
 
 const topCities = citiesData
@@ -28,11 +29,11 @@ const recentPosts = posts
   .sort((a, b) => (b.data.pubDate?.getTime() || 0) - (a.data.pubDate?.getTime() || 0))
   .slice(0, 3);
 ---
-<PageLayout metadata={metadata}>
+<PageLayout metadata={metadata} hero="dark">
   <Fragment slot="announcement"><span></span></Fragment>
 
   <PageHero
-    title={`Find a ${config.primaryKeyword || config.name}`}
+    title={`Find ${articleFor(config.primaryKeyword || config.name)} ${config.primaryKeyword || config.name}`}
     subtitle={`Search ${totalProviders.toLocaleString()}+ curated providers across ${totalCities} cities. Every listing includes credentials, services, and direct contact.`}
   >
     <div class="max-w-xl mt-6">
@@ -94,7 +95,7 @@ const recentPosts = posts
       <!-- Top cities -->
       <div class="mb-10">
         <h2 class="text-xl font-bold text-default mb-1">Top Markets</h2>
-        <p class="text-sm text-muted mb-4">Cities with the most {config.name.toLowerCase()} on our platform.</p>
+        <p class="text-sm text-muted mb-4">Cities with the most {smartLower(config.name)} on our platform.</p>
         <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
           {topCitiesDisplay.map(c => (
             <a href={`/locations/${c.stateSlug}/${c.slug}/`} class="flex items-center justify-between bg-white rounded-xl border border-gray-200 px-4 py-3 no-underline hover:border-primary hover:shadow-sm transition-all group">
@@ -115,7 +116,7 @@ const recentPosts = posts
       {recentPosts.length > 0 && (
         <div>
           <h2 class="text-xl font-bold text-default mb-1">Industry Insights</h2>
-          <p class="text-sm text-muted mb-4">Guides and analysis for {config.buyerPersona} hiring {config.name.toLowerCase()}.</p>
+          <p class="text-sm text-muted mb-4">Guides and analysis for {config.buyerPersona} hiring {smartLower(config.name)}.</p>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
             {recentPosts.map(post => (
               <a href={`/blog/${post.id}/`} class="block bg-white rounded-xl border border-gray-200 p-5 no-underline hover:border-primary hover:shadow-sm transition-all">
@@ -282,6 +283,9 @@ const recentPosts = posts
         el.innerHTML = '';
         new PagefindUI({
           element: '#search',
+          // Explicit bundlePath — without it Pagefind tries to load
+          // /search/pagefind-entry.json (relative) which 404s.
+          bundlePath: '/pagefind/',
           showSubResults: true,
           showImages: false,
           resetStyles: false,

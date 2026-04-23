@@ -40,25 +40,30 @@
   },
   "stripeSponsoredLink": "",
   "stripeCityProLink": "",
-  "stripeFeaturedMonthlyLink": "",
-  "stripeFeaturedAnnualLink": "",
-  "stripeCityProMonthlyLink": "",
-  "stripeCityProAnnualLink": "",
-  "stripeFeaturedProductId": "",
-  "stripeCityProProductId": "",
-  "stripeFeaturedMonthlyPriceId": "",
-  "stripeFeaturedAnnualPriceId": "",
-  "stripeCityProMonthlyPriceId": "",
-  "stripeCityProAnnualPriceId": "",
+  "stripeFeaturedMonthlyLink": "https://buy.stripe.com/14A9AS0YO49q5Ted2Fa3u1E",
+  "stripeFeaturedAnnualLink": "https://buy.stripe.com/aFa9ASbDs49q2H20fTa3u1F",
+  "stripeCityProMonthlyLink": "https://buy.stripe.com/6oU6oG36WgWc81mgeRa3u1G",
+  "stripeCityProAnnualLink": "https://buy.stripe.com/7sYdR8bDs49q81m1jXa3u1H",
+  "stripeFeaturedProductId": "prod_UKrXg0A7ehBvEv",
+  "stripeCityProProductId": "prod_UKrX0u2nqsltqL",
+  "stripeFeaturedMonthlyPriceId": "price_1TMBo3CIgRyRDQ2P2XpdsC4Q",
+  "stripeFeaturedAnnualPriceId": "price_1TMBo4CIgRyRDQ2PEZw581Ck",
+  "stripeCityProMonthlyPriceId": "price_1TMBo6CIgRyRDQ2POV5j42MY",
+  "stripeCityProAnnualPriceId": "price_1TMBo8CIgRyRDQ2PLCVmU2Wa",
   "pricing": {
     "featuredMonthlyUsd": 99,
     "featuredAnnualUsd": 891,
     "cityProMonthlyUsd": 299,
     "cityProAnnualUsd": 2691
   },
+  "listmonkListId": "10",
+  "listmonkTplMagicLink": "12",
+  "listmonkTplLeadNotify": "13",
+  "listmonkTplGuideDelivery": "19",
+  "ga4MeasurementId": "G-SKEYXK2MHD",
   "turnstileSitekey": "",
   "turnsiteSitekey": "",
-  "googleAnalyticsId": "",
+  "googleAnalyticsId": "G-SKEYXK2MHD",
   "foundedYear": 2026,
   "listings": {
     "schema": [
@@ -191,5 +196,6 @@
         "scrape_hint": "Check for fee schedule, 'Rates', or '$X/hour' mentions; return true if any pricing information visible, false if 'contact for rates' or absent."
       }
     ]
-  }
+  },
+  "allListings": []
 }

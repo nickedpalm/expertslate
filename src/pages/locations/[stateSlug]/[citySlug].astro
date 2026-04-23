@@ -10,7 +10,7 @@ import NewsletterSignup from '~/components/directory/NewsletterSignup.astro';
 import config from '~/config';
 import citiesData from '~/data/cities.json';
 import { getListingsForCity } from '~/lib/listings';
-import { titleCase, articleFor } from '~/utils/utils';
+import { titleCase, articleFor, smartLower} from '~/utils/utils';
 import { getCollection, render } from 'astro:content';
 
 export async function getStaticPaths() {
@@ -56,7 +56,10 @@ const pins = listings.filter(l => l.lat && l.lat !== 0).map(l => ({ lat: l.lat, 
 const ratedListings = listings.filter(l => l.rating > 0);
 const avgRating = ratedListings.length > 0 ? (ratedListings.reduce((s, l) => s + l.rating, 0) / ratedListings.length).toFixed(1) : null;
 const totalReviews = listings.reduce((s, l) => s + (l.review_count || 0), 0);
-const certifiedCount = listings.filter(l => l.certifications?.some(c => c.toUpperCase().includes('RPR'))).length;
+const credentialKey = (config.primaryCredential || '').toUpperCase();
+const certifiedCount = credentialKey
+  ? listings.filter(l => l.certifications?.some(c => c.toUpperCase().includes(credentialKey))).length
+  : 0;
 const certPct = listings.length > 0 ? Math.round(certifiedCount / listings.length * 100) : 0;
 
 const currentYear = new Date().getFullYear();
@@ -65,8 +68,8 @@ const title = listings.length > 0
   ? `${listings.length} Best ${config.name} in ${cityInfo.city}, ${cityInfo.state} (${currentYear})`
   : `Find ${config.name} in ${cityInfo.city}, ${cityInfo.state} (${currentYear})`;
 const metaDescription = listings.length > 0
-  ? `Compare ${listings.length} curated ${config.name.toLowerCase()} in ${cityInfo.city}, ${cityInfo.state}. ${certifiedCount > 0 ? `${certifiedCount} ${config.primaryCredential}-certified. ` : ''}Read real reviews, check credentials, and request free quotes. Updated ${currentMonth}.`
-  : `Find ${config.name.toLowerCase()} in ${cityInfo.city}, ${cityInfo.state}. Browse nearby cities with verified providers, check credentials, and request free quotes. Updated ${currentMonth}.`;
+  ? `Compare ${listings.length} curated ${smartLower(config.name)} in ${cityInfo.city}, ${cityInfo.state}. ${certifiedCount > 0 ? `${certifiedCount} ${config.primaryCredential}-certified. ` : ''}Read real reviews, check credentials, and request free quotes. Updated ${currentMonth}.`
+  : `Find ${smartLower(config.name)} in ${cityInfo.city}, ${cityInfo.state}. Browse nearby cities with verified providers, check credentials, and request free quotes. Updated ${currentMonth}.`;
 
 // Initials helper
 function getInitials(name: string): string {
@@ -129,18 +132,18 @@ const faqSchema = {
   mainEntity: [
     {
       '@type': 'Question',
-      name: `How much does a ${config.primaryKeyword || config.name.toLowerCase()} cost in ${cityInfo.city}?`,
-      acceptedAnswer: { '@type': 'Answer', text: `Court reporting in ${cityInfo.city} typically costs ${config.jobValue || '$250-$1,500+'}, depending on duration, complexity, realtime requirements, and turnaround time. Expedited transcripts and realtime feeds will cost more.` },
+      name: `How much does a ${config.primaryKeyword || smartLower(config.name)} cost in ${cityInfo.city}?`,
+      acceptedAnswer: { '@type': 'Answer', text: `${titleCase(config.primaryKeyword || config.name)} services in ${cityInfo.city} typically run ${config.jobValue || '$250-$1,500+'} depending on scope, complexity, and turnaround time. Expedited work and specialized equipment add cost.` },
     },
     {
       '@type': 'Question',
-      name: `What should I look for in a ${config.primaryKeyword || config.name.toLowerCase()}?`,
-      acceptedAnswer: { '@type': 'Answer', text: `Look for ${config.primaryCredential} (Registered Professional Reporter) from NCRA — it's the industry gold standard. Also check reviews, ask about realtime capabilities, and confirm they can handle your jurisdiction's requirements.` },
+      name: `What should I look for in a ${config.primaryKeyword || smartLower(config.name)}?`,
+      acceptedAnswer: { '@type': 'Answer', text: `Look for ${config.primaryCredential} — it's the credential that separates qualified ${smartLower(config.name)} from the rest. Also verify insurance, check reviews, and confirm they can handle your project's specific requirements.` },
     },
     {
       '@type': 'Question',
-      name: `How many ${config.name.toLowerCase()} are in ${cityInfo.city}?`,
-      acceptedAnswer: { '@type': 'Answer', text: `There are currently ${listings.length} court reporting providers listed in ${cityInfo.city}, ${cityInfo.state} on ${config.brandName}.${claimed.length + featured.length > 0 ? ` Of those, ${claimed.length + featured.length} have claimed profiles with complete information and reviews.` : ''}` },
+      name: `How many ${smartLower(config.name)} are in ${cityInfo.city}?`,
+      acceptedAnswer: { '@type': 'Answer', text: `There are currently ${listings.length} ${smartLower(config.name)} listed in ${cityInfo.city}, ${cityInfo.state} on ${config.brandName}.${claimed.length + featured.length > 0 ? ` Of those, ${claimed.length + featured.length} have claimed profiles with complete information and reviews.` : ''}` },
     },
     {
       '@type': 'Question',
@@ -157,12 +160,12 @@ const metadata = {
   openGraph: { images: [{ url: ogImage, width: 1200, height: 630 }] },
 };
 ---
-<PageLayout metadata={metadata}>
+<PageLayout metadata={metadata} hero="dark">
   <Fragment slot="announcement"><span></span></Fragment>
 
   <PageHero
     title={`${config.name} in ${cityInfo.city}, ${cityInfo.state}`}
-    subtitle={`Compare curated ${config.name.toLowerCase()}, check certifications, read reviews, and request quotes — all in one place.`}
+    subtitle={`Compare curated ${smartLower(config.name)}, check certifications, read reviews, and request quotes — all in one place.`}
     breadcrumbs={[
       { label: cityInfo.stateName || cityInfo.state, href: `/states/${cityInfo.stateSlug}/` },
       { label: cityInfo.city },
@@ -173,6 +176,7 @@ const metadata = {
       ...(totalReviews > 0 ? [{ value: totalReviews, label: 'reviews' }] : []),
     ]}
     size="compact"
+    bgImage={content?.data?.image}
   >
     <div class="flex gap-3 md:gap-5 mt-5 flex-wrap">
       <div class="flex items-center gap-1.5 text-xs text-white/50 font-medium"><span class="text-sm">&#x2713;</span> Researched credentials</div>
@@ -240,7 +244,7 @@ const metadata = {
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-9">
               {featured.map(listing => {
                 const initials = getInitials(listing.name);
-                const hasRPR = listing.certifications?.some(c => c.toUpperCase().includes('RPR'));
+                const hasRPR = credentialKey && listing.certifications?.some(c => c.toUpperCase().includes(credentialKey));
                 const stars = starString(listing.rating);
                 const desc = listing.description && listing.description.length > 180 ? listing.description.slice(0, 180) + '...' : listing.description;
                 const tags = [...(listing.certifications || []), ...(listing.services || [])].slice(0, 4);
@@ -354,7 +358,7 @@ const metadata = {
         {/* Mid-page CTA */}
         <div class="bg-gradient-to-br from-primary-50 to-primary-100 border border-primary-200 rounded-2xl px-8 py-7 mb-9 flex items-center justify-between flex-wrap gap-4 max-md:flex-col max-md:text-center">
           <div>
-            <h3 class="text-[17px] font-bold text-primary-800 mb-1">Are you a ${config.primaryKeyword || config.name.toLowerCase()} in {cityInfo.city}?</h3>
+            <h3 class="text-[17px] font-bold text-primary-800 mb-1">Are you a {config.primaryKeyword || smartLower(config.name)} in {cityInfo.city}?</h3>
             <p class="text-sm text-primary-500">Claim your free listing or get Sponsored placement to appear above other providers.</p>
           </div>
           <a href="/advertise/" class="btn-action-primary">List Your Business &rarr;</a>
@@ -464,7 +468,7 @@ const metadata = {
         <div class="text-center">
           <div class="w-12 h-12 bg-primary-50 rounded-xl flex items-center justify-center text-[22px] mx-auto mb-3">&#x1F4E9;</div>
           <h3 class="text-sm font-bold mb-1">Request Quotes</h3>
-          <p class="text-[13px] text-gray-500 leading-snug">Select up to 5 providers and send your case details. Free, no obligation.</p>
+          <p class="text-[13px] text-gray-500 leading-snug">Select up to 5 providers and send your project details. Free, no obligation.</p>
         </div>
         <div class="text-center">
           <div class="w-12 h-12 bg-primary-50 rounded-xl flex items-center justify-center text-[22px] mx-auto mb-3">&#x2696;&#xFE0F;</div>
@@ -563,16 +567,16 @@ const metadata = {
     {/* FAQ — accordion */}
     <FAQAccordion faqs={[
       {
-        question: `How much does a ${config.primaryKeyword || config.name.toLowerCase()} cost in ${cityInfo.city}?`,
-        answer: `Court reporting in ${cityInfo.city} typically costs ${config.jobValue || '$250-$1,500+'}, depending on duration, complexity, and turnaround requirements. Expedited transcripts and realtime feeds will cost more.`,
+        question: `How much does a ${config.primaryKeyword || smartLower(config.name)} cost in ${cityInfo.city}?`,
+        answer: `${titleCase(config.primaryKeyword || config.name)} services in ${cityInfo.city} typically run ${config.jobValue || '$250-$1,500+'}, depending on scope, complexity, and turnaround requirements. Expedited work and specialized equipment add cost.`,
       },
       {
-        question: 'What should I look for in a ${config.primaryKeyword || config.name.toLowerCase()}?',
-        answer: "Look for ${config.primaryCredential} (Registered Professional Reporter) from NCRA — it's the industry gold standard. Also check reviews, ask about realtime capabilities, and confirm they can handle your jurisdiction's requirements.",
+        question: `What should I look for in a ${config.primaryKeyword || smartLower(config.name)}?`,
+        answer: `Look for ${config.primaryCredential} — it's the credential that separates qualified ${smartLower(config.name)} from the rest. Also verify insurance, check reviews, and confirm they can handle your project's specific requirements.`,
       },
       {
-        question: `How many ${config.name.toLowerCase()} are in ${cityInfo.city}?`,
-        answer: `There are currently ${listings.length} court reporting providers listed in ${cityInfo.city}, ${cityInfo.state} on ${config.brandName}.${claimed.length + featured.length > 0 ? ` Of those, ${claimed.length + featured.length} have claimed profiles with complete information and reviews.` : ''}`,
+        question: `How many ${smartLower(config.name)} are in ${cityInfo.city}?`,
+        answer: `There are currently ${listings.length} ${smartLower(config.name)} listed in ${cityInfo.city}, ${cityInfo.state} on ${config.brandName}.${claimed.length + featured.length > 0 ? ` Of those, ${claimed.length + featured.length} have claimed profiles with complete information and reviews.` : ''}`,
       },
       {
         question: 'What does "Sponsored" mean on a listing?',

@@ -108,7 +108,7 @@ const topCities = allCitiesWithCount.slice(0, 6);
 const postUrl = `${config.siteUrl}/blog/${post.id}/`;
 const isPillar = tags.includes('pillar');
 ---
-<PageLayout metadata={metadata}>
+<PageLayout metadata={metadata} hero="dark">
   <Fragment slot="announcement"><span></span></Fragment>
 
   <!-- Reading Progress Bar -->
@@ -327,7 +327,7 @@ const isPillar = tags.includes('pillar');
           </div>
 
           <!-- Sidebar CTA -->
-          <div class="bg-gradient-to-br from-[#0f2744] to-[#1e3a5f] rounded-xl p-5 text-center">
+          <div class="bg-gradient-to-br from-primary-900 to-primary-800 rounded-xl p-5 text-center">
             <h4 class="text-base font-bold text-white mb-2">Are You {articleFor(config.primaryKeyword, true)} {titleCase(config.primaryKeyword)}?</h4>
             <p class="text-sm text-primary-200/70 mb-4 leading-relaxed">Claim your free listing and get found by clients searching for {config.primaryKeyword} services.</p>
             <a href="/provider/login/" class="inline-block px-5 py-2.5 bg-primary-600 text-white rounded-lg font-semibold text-sm no-underline hover:bg-primary-700 transition-colors">Claim Your Listing</a>
@@ -609,7 +609,7 @@ const isPillar = tags.includes('pillar');
   .inline-cta {
     padding: 32px;
     border-radius: 12px;
-    background: linear-gradient(135deg, #0f2744, #1e3a5f);
+    background: linear-gradient(135deg, var(--hero-grad-start, #0f2744), var(--hero-grad-mid, #1e3a5f));
     text-align: center;
   }
   .inline-cta h3 {

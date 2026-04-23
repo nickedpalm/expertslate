@@ -24,6 +24,7 @@ export interface Env {
 
   // Security
   TURNSTILE_SECRET_KEY?: string;
+  BOOTSTRAP_VERIFY_TOKEN?: string;  // Shared secret for verify.e2e harness to bypass Turnstile
   HASH_SALT?: string;        // per-vertical salt for IP hashing
 
   // Phone verification
